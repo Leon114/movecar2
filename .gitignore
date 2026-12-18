@@ -1,0 +1,7 @@
+Out/
+__pycache__/
+*.elf
+*.bin
+*.hex
+*.log
+*.uvguix.*
