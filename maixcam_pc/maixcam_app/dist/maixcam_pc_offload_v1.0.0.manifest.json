@@ -1,0 +1,17 @@
+{
+  "maixtool_version": "1.4.4",
+  "package": "maixcam_pc_offload_v1.0.0.zip",
+  "sha256": "c5f4eb9273fd8a8beea3dd0a9849563e8c0c3d3e846ee1f3162f567a02ee183a",
+  "bytes": 9402,
+  "files": {
+    "maixcam_pc_offload/app.yaml": "69bb96d2d738ea2e878a84566f413d80fe7036df30ac98e2be1da5acf3e4efc6",
+    "maixcam_pc_offload/app_transport.py": "fc9b25c718704724d52f14ec8616e1c485c1537ecc0a652acdfbc68650f605e2",
+    "maixcam_pc_offload/config.json": "39ea617b4d5665dc68776dd5183c5ee1be4bb9a8558f1c42580d80384f4c421a",
+    "maixcam_pc_offload/device_server.py": "27c8ea7339f981595316865a7727d17e29502b0c78f2e617a9aa3dea2c8ddaee",
+    "maixcam_pc_offload/main.py": "d979c49c5ab46199369fff201579645665664298c9ff0961a71c0542152d8dfe",
+    "maixcam_pc_offload/protocol.py": "fd60b1b0d61c09f059f57d30dcebc6a24805120c6c18898c11a51274b700c587",
+    "maixcam_pc_offload/README.md": "5812b74fd70fa65245f5de9326b79122d0cf2579f52f9f96119fcef6a1a79efd",
+    "maixcam_pc_offload/uart_forward.py": "f900626b7fac824b90b5f4e515a86d94f3dc54b4315096d5e7257eba1840543d",
+    "maixcam_pc_offload/uart_packet.py": "d15676dc6861176cd186bd691224dd6c4c266447122b59eac84b572ffcbaaa76"
+  }
+}

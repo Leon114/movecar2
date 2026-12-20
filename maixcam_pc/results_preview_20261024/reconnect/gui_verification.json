@@ -1,0 +1,183 @@
+{
+  "idle_no_vision_runtime": true,
+  "button_control_runs": [
+    {
+      "frames": 92,
+      "result_acks": 92,
+      "elapsed_s": 2.6690869000012754,
+      "recorded_frames": 92,
+      "continuous": true,
+      "stopped_by_request": true,
+      "connection": {
+        "pc_local_address": [
+          "192.168.137.1",
+          14745
+        ],
+        "pc_peer_address": [
+          "192.168.137.61",
+          9100
+        ],
+        "device_server_address": [
+          "192.168.137.61",
+          9100
+        ],
+        "device_client_address": [
+          "192.168.137.1",
+          14745
+        ]
+      },
+      "camera_buffers": 1,
+      "camera_fps_requested": 60,
+      "capture_format": "yuv",
+      "coalesce_frames": true,
+      "wire_format": "jpeg",
+      "jpeg_quality": 80,
+      "pipeline_fps": 34.46871662363486,
+      "resolution": [
+        320,
+        240
+      ],
+      "mode": "green",
+      "opencv_threads": 1,
+      "opencv": "5.0.0",
+      "source_sha256": "5aacbed3906bd8e5ef455ea9f940ce85425fa2a3872f0fd8fbec9dd7d5499976",
+      "mean_decode_ms": 0.3174880434728592,
+      "mean_algorithm_ms": 0.6060108694921086,
+      "mean_device_cycle_ms": 26.359293913045526,
+      "median_device_cycle_ms": 26.097879999952056,
+      "p95_device_cycle_ms": 34.5295619999888,
+      "max_device_cycle_ms": 38.750919999984035,
+      "steady_mean_device_cycle_ms": 26.634871707315362,
+      "steady_p95_device_cycle_ms": 34.68414200006009,
+      "green_detected_frames": 92,
+      "preview_frames": 92,
+      "mean_preview_publish_ms": 0.1750902180071495,
+      "latency_note": "Device cycle is camera read + encode + transmit + PC processing + returned result; sensor exposure/queued-frame age not measured.",
+      "mean_capture_read_ms": 1.0666873913084165,
+      "mean_jpeg_encode_ms": 12.479752608686814,
+      "mean_capture_encode_ms": 13.546439999995231,
+      "mean_jpeg_bytes": 11340.076086956522,
+      "stop_button_to_worker_exit_ms": 78.00000000861473,
+      "output": "maixcam_pc\\results_preview_20261024\\reconnect\\sessions\\20261024_110059_f3d328"
+    },
+    {
+      "frames": 92,
+      "result_acks": 92,
+      "elapsed_s": 2.722613800011459,
+      "recorded_frames": 92,
+      "continuous": true,
+      "stopped_by_request": true,
+      "connection": {
+        "pc_local_address": [
+          "192.168.137.1",
+          14800
+        ],
+        "pc_peer_address": [
+          "192.168.137.61",
+          9100
+        ],
+        "device_server_address": [
+          "192.168.137.61",
+          9100
+        ],
+        "device_client_address": [
+          "192.168.137.1",
+          14800
+        ]
+      },
+      "camera_buffers": 1,
+      "camera_fps_requested": 60,
+      "capture_format": "yuv",
+      "coalesce_frames": true,
+      "wire_format": "jpeg",
+      "jpeg_quality": 80,
+      "pipeline_fps": 33.79105769595849,
+      "resolution": [
+        320,
+        240
+      ],
+      "mode": "green",
+      "opencv_threads": 1,
+      "opencv": "5.0.0",
+      "source_sha256": "5aacbed3906bd8e5ef455ea9f940ce85425fa2a3872f0fd8fbec9dd7d5499976",
+      "mean_decode_ms": 0.3850097826849062,
+      "mean_algorithm_ms": 0.6408130439408326,
+      "mean_device_cycle_ms": 26.86679739130558,
+      "median_device_cycle_ms": 27.042759999972077,
+      "p95_device_cycle_ms": 32.75405000009641,
+      "max_device_cycle_ms": 38.957440000103816,
+      "steady_mean_device_cycle_ms": 27.04249512195164,
+      "steady_p95_device_cycle_ms": 32.8785500000663,
+      "green_detected_frames": 92,
+      "preview_frames": 92,
+      "mean_preview_publish_ms": 0.19087282587703236,
+      "latency_note": "Device cycle is camera read + encode + transmit + PC processing + returned result; sensor exposure/queued-frame age not measured.",
+      "mean_capture_read_ms": 0.989127826071383,
+      "mean_jpeg_encode_ms": 12.05034478261308,
+      "mean_capture_encode_ms": 13.039472608684461,
+      "mean_jpeg_bytes": 11309.04347826087,
+      "stop_button_to_worker_exit_ms": 62.000000005355105,
+      "output": "maixcam_pc\\results_preview_20261024\\reconnect\\sessions\\20261024_110103_25a077"
+    },
+    {
+      "frames": 63,
+      "result_acks": 63,
+      "elapsed_s": 1.8806051999999909,
+      "recorded_frames": 63,
+      "continuous": true,
+      "stopped_by_request": true,
+      "connection": {
+        "pc_local_address": [
+          "192.168.137.1",
+          14969
+        ],
+        "pc_peer_address": [
+          "192.168.137.61",
+          9100
+        ],
+        "device_server_address": [
+          "192.168.137.61",
+          9100
+        ],
+        "device_client_address": [
+          "192.168.137.1",
+          14969
+        ]
+      },
+      "camera_buffers": 1,
+      "camera_fps_requested": 60,
+      "capture_format": "yuv",
+      "coalesce_frames": true,
+      "wire_format": "jpeg",
+      "jpeg_quality": 80,
+      "pipeline_fps": 33.49985419587285,
+      "resolution": [
+        320,
+        240
+      ],
+      "mode": "green",
+      "opencv_threads": 1,
+      "opencv": "5.0.0",
+      "source_sha256": "5aacbed3906bd8e5ef455ea9f940ce85425fa2a3872f0fd8fbec9dd7d5499976",
+      "mean_decode_ms": 0.34813015718966545,
+      "mean_algorithm_ms": 0.5890412691755161,
+      "mean_device_cycle_ms": 27.1553530158541,
+      "median_device_cycle_ms": 27.672760000086782,
+      "p95_device_cycle_ms": 33.505535999984204,
+      "max_device_cycle_ms": 36.506839999901786,
+      "steady_mean_device_cycle_ms": 27.76609207544339,
+      "steady_p95_device_cycle_ms": 33.76160799994068,
+      "green_detected_frames": 63,
+      "preview_frames": 63,
+      "mean_preview_publish_ms": 0.21116984088809068,
+      "latency_note": "Device cycle is camera read + encode + transmit + PC processing + returned result; sensor exposure/queued-frame age not measured.",
+      "mean_capture_read_ms": 0.9118812698192963,
+      "mean_jpeg_encode_ms": 12.024876190487644,
+      "mean_capture_encode_ms": 12.936757460306941,
+      "mean_jpeg_bytes": 11309.984126984127,
+      "output": "maixcam_pc\\results_preview_20261024\\reconnect\\sessions\\20261024_110109_675e2e",
+      "after_forced_disconnect": true
+    }
+  ],
+  "forced_disconnect_then_restart": true
+}

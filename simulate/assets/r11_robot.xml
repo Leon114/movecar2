@@ -1,0 +1,217 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujocoinclude>
+  <!-- Auto-generated from SolidWorks R11 (02_含五档扫码相机试装/QR01_R11扫码摄像头五档试装.SLDASM) -->
+  <!-- Body frame: +X=W(车头), +Y=A(左·3托盘侧), -Y=D(右·QR扫码相机侧), +Z=上, Z=0为地面接触面 -->
+  <asset>
+    <mesh name="r11_link0_base" file="meshes/r11_mj/link0_base.stl" />
+    <mesh name="r11_link1_yaw" file="meshes/r11_mj/link1_yaw.stl" />
+    <mesh name="r11_link2_z" file="meshes/r11_mj/link2_z.stl" />
+    <mesh name="r11_link3_r" file="meshes/r11_mj/link3_r.stl" />
+    <mesh name="r11_link4_fl" file="meshes/r11_mj/link4_finger_left.stl" />
+    <mesh name="r11_link5_fr" file="meshes/r11_mj/link5_finger_right.stl" />
+  </asset>
+
+  <worldbody>
+    <body name="r11_base" pos="0 0 0">
+      <joint name="car_x" type="slide" axis="1 0 0" range="-1.25 1.25" damping="2.0" />
+      <joint name="car_y" type="slide" axis="0 1 0" range="-1.25 1.25" damping="2.0" />
+      <joint name="car_yaw" type="hinge" axis="0 0 1" limited="false" damping="0.3" />
+      <inertial pos="0 0 0.06" mass="3.8" diaginertia="0.04 0.04 0.06" />
+
+      <!-- Visual mesh -->
+      <geom name="r11_vis_base" type="mesh" mesh="r11_link0_base" rgba="0.18 0.22 0.27 1" contype="0" conaffinity="0" />
+      <!-- Visible White 3-Tray Assembly (updated from yellow -> white, with hollow interior shadow & connecting bridges) -->
+      <geom name="r11_vis_tray1_base" type="cylinder" pos="-0.063923 0.087169 0.085600" size="0.0291 0.0028" rgba="0.72 0.74 0.77 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray1_r00" type="box" pos="-0.036123 0.087169 0.095650" size="0.00135 0.00420 0.00725" xyaxes="1.000000 0.000000 0 -0.000000 1.000000 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray1_r01" type="box" pos="-0.037070 0.094364 0.095650" size="0.00135 0.00420 0.00725" xyaxes="0.965926 0.258819 0 -0.258819 0.965926 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray1_r02" type="box" pos="-0.039847 0.101069 0.095650" size="0.00135 0.00420 0.00725" xyaxes="0.866025 0.500000 0 -0.500000 0.866025 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray1_r03" type="box" pos="-0.044265 0.106827 0.095650" size="0.00135 0.00420 0.00725" xyaxes="0.707107 0.707107 0 -0.707107 0.707107 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray1_r04" type="box" pos="-0.050023 0.111245 0.095650" size="0.00135 0.00420 0.00725" xyaxes="0.500000 0.866025 0 -0.866025 0.500000 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray1_r05" type="box" pos="-0.056728 0.114022 0.095650" size="0.00135 0.00420 0.00725" xyaxes="0.258819 0.965926 0 -0.965926 0.258819 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray1_r06" type="box" pos="-0.063923 0.114969 0.095650" size="0.00135 0.00420 0.00725" xyaxes="0.000000 1.000000 0 -1.000000 0.000000 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray1_r07" type="box" pos="-0.071118 0.114022 0.095650" size="0.00135 0.00420 0.00725" xyaxes="-0.258819 0.965926 0 -0.965926 -0.258819 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray1_r08" type="box" pos="-0.077823 0.111245 0.095650" size="0.00135 0.00420 0.00725" xyaxes="-0.500000 0.866025 0 -0.866025 -0.500000 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray1_r09" type="box" pos="-0.083581 0.106827 0.095650" size="0.00135 0.00420 0.00725" xyaxes="-0.707107 0.707107 0 -0.707107 -0.707107 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray1_r10" type="box" pos="-0.087999 0.101069 0.095650" size="0.00135 0.00420 0.00725" xyaxes="-0.866025 0.500000 0 -0.500000 -0.866025 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray1_r11" type="box" pos="-0.090776 0.094364 0.095650" size="0.00135 0.00420 0.00725" xyaxes="-0.965926 0.258819 0 -0.258819 -0.965926 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray1_r12" type="box" pos="-0.091723 0.087169 0.095650" size="0.00135 0.00420 0.00725" xyaxes="-1.000000 0.000000 0 -0.000000 -1.000000 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray1_r13" type="box" pos="-0.090776 0.079974 0.095650" size="0.00135 0.00420 0.00725" xyaxes="-0.965926 -0.258819 0 0.258819 -0.965926 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray1_r14" type="box" pos="-0.087999 0.073269 0.095650" size="0.00135 0.00420 0.00725" xyaxes="-0.866025 -0.500000 0 0.500000 -0.866025 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray1_r15" type="box" pos="-0.083581 0.067511 0.095650" size="0.00135 0.00420 0.00725" xyaxes="-0.707107 -0.707107 0 0.707107 -0.707107 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray1_r16" type="box" pos="-0.077823 0.063093 0.095650" size="0.00135 0.00420 0.00725" xyaxes="-0.500000 -0.866025 0 0.866025 -0.500000 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray1_r17" type="box" pos="-0.071118 0.060316 0.095650" size="0.00135 0.00420 0.00725" xyaxes="-0.258819 -0.965926 0 0.965926 -0.258819 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray1_r18" type="box" pos="-0.063923 0.059369 0.095650" size="0.00135 0.00420 0.00725" xyaxes="-0.000000 -1.000000 0 1.000000 -0.000000 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray1_r19" type="box" pos="-0.056728 0.060316 0.095650" size="0.00135 0.00420 0.00725" xyaxes="0.258819 -0.965926 0 0.965926 0.258819 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray1_r20" type="box" pos="-0.050023 0.063093 0.095650" size="0.00135 0.00420 0.00725" xyaxes="0.500000 -0.866025 0 0.866025 0.500000 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray1_r21" type="box" pos="-0.044265 0.067511 0.095650" size="0.00135 0.00420 0.00725" xyaxes="0.707107 -0.707107 0 0.707107 0.707107 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray1_r22" type="box" pos="-0.039847 0.073269 0.095650" size="0.00135 0.00420 0.00725" xyaxes="0.866025 -0.500000 0 0.500000 0.866025 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray1_r23" type="box" pos="-0.037070 0.079974 0.095650" size="0.00135 0.00420 0.00725" xyaxes="0.965926 -0.258819 0 0.258819 0.965926 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray2_base" type="cylinder" pos="0.027828 0.110593 0.085600" size="0.0291 0.0028" rgba="0.72 0.74 0.77 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray2_r00" type="box" pos="0.055628 0.110593 0.095650" size="0.00135 0.00420 0.00725" xyaxes="1.000000 0.000000 0 -0.000000 1.000000 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray2_r01" type="box" pos="0.054681 0.117788 0.095650" size="0.00135 0.00420 0.00725" xyaxes="0.965926 0.258819 0 -0.258819 0.965926 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray2_r02" type="box" pos="0.051904 0.124493 0.095650" size="0.00135 0.00420 0.00725" xyaxes="0.866025 0.500000 0 -0.500000 0.866025 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray2_r03" type="box" pos="0.047486 0.130251 0.095650" size="0.00135 0.00420 0.00725" xyaxes="0.707107 0.707107 0 -0.707107 0.707107 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray2_r04" type="box" pos="0.041728 0.134669 0.095650" size="0.00135 0.00420 0.00725" xyaxes="0.500000 0.866025 0 -0.866025 0.500000 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray2_r05" type="box" pos="0.035023 0.137446 0.095650" size="0.00135 0.00420 0.00725" xyaxes="0.258819 0.965926 0 -0.965926 0.258819 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray2_r06" type="box" pos="0.027828 0.138393 0.095650" size="0.00135 0.00420 0.00725" xyaxes="0.000000 1.000000 0 -1.000000 0.000000 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray2_r07" type="box" pos="0.020633 0.137446 0.095650" size="0.00135 0.00420 0.00725" xyaxes="-0.258819 0.965926 0 -0.965926 -0.258819 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray2_r08" type="box" pos="0.013928 0.134669 0.095650" size="0.00135 0.00420 0.00725" xyaxes="-0.500000 0.866025 0 -0.866025 -0.500000 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray2_r09" type="box" pos="0.008170 0.130251 0.095650" size="0.00135 0.00420 0.00725" xyaxes="-0.707107 0.707107 0 -0.707107 -0.707107 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray2_r10" type="box" pos="0.003752 0.124493 0.095650" size="0.00135 0.00420 0.00725" xyaxes="-0.866025 0.500000 0 -0.500000 -0.866025 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray2_r11" type="box" pos="0.000975 0.117788 0.095650" size="0.00135 0.00420 0.00725" xyaxes="-0.965926 0.258819 0 -0.258819 -0.965926 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray2_r12" type="box" pos="0.000028 0.110593 0.095650" size="0.00135 0.00420 0.00725" xyaxes="-1.000000 0.000000 0 -0.000000 -1.000000 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray2_r13" type="box" pos="0.000975 0.103398 0.095650" size="0.00135 0.00420 0.00725" xyaxes="-0.965926 -0.258819 0 0.258819 -0.965926 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray2_r14" type="box" pos="0.003752 0.096693 0.095650" size="0.00135 0.00420 0.00725" xyaxes="-0.866025 -0.500000 0 0.500000 -0.866025 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray2_r15" type="box" pos="0.008170 0.090935 0.095650" size="0.00135 0.00420 0.00725" xyaxes="-0.707107 -0.707107 0 0.707107 -0.707107 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray2_r16" type="box" pos="0.013928 0.086517 0.095650" size="0.00135 0.00420 0.00725" xyaxes="-0.500000 -0.866025 0 0.866025 -0.500000 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray2_r17" type="box" pos="0.020633 0.083740 0.095650" size="0.00135 0.00420 0.00725" xyaxes="-0.258819 -0.965926 0 0.965926 -0.258819 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray2_r18" type="box" pos="0.027828 0.082793 0.095650" size="0.00135 0.00420 0.00725" xyaxes="-0.000000 -1.000000 0 1.000000 -0.000000 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray2_r19" type="box" pos="0.035023 0.083740 0.095650" size="0.00135 0.00420 0.00725" xyaxes="0.258819 -0.965926 0 0.965926 0.258819 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray2_r20" type="box" pos="0.041728 0.086517 0.095650" size="0.00135 0.00420 0.00725" xyaxes="0.500000 -0.866025 0 0.866025 0.500000 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray2_r21" type="box" pos="0.047486 0.090935 0.095650" size="0.00135 0.00420 0.00725" xyaxes="0.707107 -0.707107 0 0.707107 0.707107 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray2_r22" type="box" pos="0.051904 0.096693 0.095650" size="0.00135 0.00420 0.00725" xyaxes="0.866025 -0.500000 0 0.500000 0.866025 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray2_r23" type="box" pos="0.054681 0.103398 0.095650" size="0.00135 0.00420 0.00725" xyaxes="0.965926 -0.258819 0 0.258819 0.965926 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray3_base" type="cylinder" pos="0.117696 0.080881 0.085600" size="0.0291 0.0028" rgba="0.72 0.74 0.77 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray3_r00" type="box" pos="0.145496 0.080881 0.095650" size="0.00135 0.00420 0.00725" xyaxes="1.000000 0.000000 0 -0.000000 1.000000 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray3_r01" type="box" pos="0.144549 0.088076 0.095650" size="0.00135 0.00420 0.00725" xyaxes="0.965926 0.258819 0 -0.258819 0.965926 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray3_r02" type="box" pos="0.141772 0.094781 0.095650" size="0.00135 0.00420 0.00725" xyaxes="0.866025 0.500000 0 -0.500000 0.866025 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray3_r03" type="box" pos="0.137354 0.100539 0.095650" size="0.00135 0.00420 0.00725" xyaxes="0.707107 0.707107 0 -0.707107 0.707107 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray3_r04" type="box" pos="0.131596 0.104957 0.095650" size="0.00135 0.00420 0.00725" xyaxes="0.500000 0.866025 0 -0.866025 0.500000 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray3_r05" type="box" pos="0.124891 0.107734 0.095650" size="0.00135 0.00420 0.00725" xyaxes="0.258819 0.965926 0 -0.965926 0.258819 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray3_r06" type="box" pos="0.117696 0.108681 0.095650" size="0.00135 0.00420 0.00725" xyaxes="0.000000 1.000000 0 -1.000000 0.000000 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray3_r07" type="box" pos="0.110501 0.107734 0.095650" size="0.00135 0.00420 0.00725" xyaxes="-0.258819 0.965926 0 -0.965926 -0.258819 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray3_r08" type="box" pos="0.103796 0.104957 0.095650" size="0.00135 0.00420 0.00725" xyaxes="-0.500000 0.866025 0 -0.866025 -0.500000 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray3_r09" type="box" pos="0.098038 0.100539 0.095650" size="0.00135 0.00420 0.00725" xyaxes="-0.707107 0.707107 0 -0.707107 -0.707107 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray3_r10" type="box" pos="0.093620 0.094781 0.095650" size="0.00135 0.00420 0.00725" xyaxes="-0.866025 0.500000 0 -0.500000 -0.866025 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray3_r11" type="box" pos="0.090843 0.088076 0.095650" size="0.00135 0.00420 0.00725" xyaxes="-0.965926 0.258819 0 -0.258819 -0.965926 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray3_r12" type="box" pos="0.089896 0.080881 0.095650" size="0.00135 0.00420 0.00725" xyaxes="-1.000000 0.000000 0 -0.000000 -1.000000 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray3_r13" type="box" pos="0.090843 0.073686 0.095650" size="0.00135 0.00420 0.00725" xyaxes="-0.965926 -0.258819 0 0.258819 -0.965926 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray3_r14" type="box" pos="0.093620 0.066981 0.095650" size="0.00135 0.00420 0.00725" xyaxes="-0.866025 -0.500000 0 0.500000 -0.866025 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray3_r15" type="box" pos="0.098038 0.061223 0.095650" size="0.00135 0.00420 0.00725" xyaxes="-0.707107 -0.707107 0 0.707107 -0.707107 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray3_r16" type="box" pos="0.103796 0.056805 0.095650" size="0.00135 0.00420 0.00725" xyaxes="-0.500000 -0.866025 0 0.866025 -0.500000 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray3_r17" type="box" pos="0.110501 0.054028 0.095650" size="0.00135 0.00420 0.00725" xyaxes="-0.258819 -0.965926 0 0.965926 -0.258819 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray3_r18" type="box" pos="0.117696 0.053081 0.095650" size="0.00135 0.00420 0.00725" xyaxes="-0.000000 -1.000000 0 1.000000 -0.000000 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray3_r19" type="box" pos="0.124891 0.054028 0.095650" size="0.00135 0.00420 0.00725" xyaxes="0.258819 -0.965926 0 0.965926 0.258819 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray3_r20" type="box" pos="0.131596 0.056805 0.095650" size="0.00135 0.00420 0.00725" xyaxes="0.500000 -0.866025 0 0.866025 0.500000 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray3_r21" type="box" pos="0.137354 0.061223 0.095650" size="0.00135 0.00420 0.00725" xyaxes="0.707107 -0.707107 0 0.707107 0.707107 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray3_r22" type="box" pos="0.141772 0.066981 0.095650" size="0.00135 0.00420 0.00725" xyaxes="0.866025 -0.500000 0 0.500000 0.866025 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray3_r23" type="box" pos="0.144549 0.073686 0.095650" size="0.00135 0.00420 0.00725" xyaxes="0.965926 -0.258819 0 0.258819 0.965926 0" rgba="0.96 0.97 0.98 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray_bridge12" type="box" pos="-0.018047 0.098881 0.091500" size="0.02135 0.00900 0.00420" xyaxes="0.968922 0.247366 0 -0.247366 0.968922 0" rgba="0.93 0.94 0.96 1" contype="0" conaffinity="0" />
+      <geom name="r11_vis_tray_bridge23" type="box" pos="0.072762 0.095737 0.091500" size="0.02133 0.00900 0.00420" xyaxes="0.949454 -0.313907 0 0.313907 0.949454 0" rgba="0.93 0.94 0.96 1" contype="0" conaffinity="0" />
+
+      <!-- Lightweight chassis collision envelope (below tray cups) + 3 real hollow physical tray cups -->
+      <geom name="r11_col_chassis" type="box" pos="0.000221 0.000520 0.048000" size="0.149263 0.139072 0.038000" group="3" rgba="0.2 0.6 0.9 0.2" contype="2" conaffinity="1" />
+      <geom name="r11_cup1_floor" type="cylinder" pos="-0.063923 0.087169 0.084800" size="0.029 0.003" group="3" rgba="0.95 0.8 0.1 0.4" contype="2" conaffinity="1" friction="1.2 0.015 0.0005" class="arena_contact" />
+      <geom name="r11_cup1_w0" type="box" pos="-0.034123 0.087169 0.095300" size="0.002000 0.013344 0.007500" xyaxes="1.000000 0.000000 0 -0.000000 1.000000 0" group="3" rgba="0.95 0.8 0.1 0.3" contype="2" conaffinity="1" friction="0.8 0.01 0.0002" class="arena_contact" />
+      <geom name="r11_cup1_w1" type="box" pos="-0.042851 0.108241 0.095300" size="0.002000 0.013344 0.007500" xyaxes="0.707107 0.707107 0 -0.707107 0.707107 0" group="3" rgba="0.95 0.8 0.1 0.3" contype="2" conaffinity="1" friction="0.8 0.01 0.0002" class="arena_contact" />
+      <geom name="r11_cup1_w2" type="box" pos="-0.063923 0.116969 0.095300" size="0.002000 0.013344 0.007500" xyaxes="0.000000 1.000000 0 -1.000000 0.000000 0" group="3" rgba="0.95 0.8 0.1 0.3" contype="2" conaffinity="1" friction="0.8 0.01 0.0002" class="arena_contact" />
+      <geom name="r11_cup1_w3" type="box" pos="-0.084995 0.108241 0.095300" size="0.002000 0.013344 0.007500" xyaxes="-0.707107 0.707107 0 -0.707107 -0.707107 0" group="3" rgba="0.95 0.8 0.1 0.3" contype="2" conaffinity="1" friction="0.8 0.01 0.0002" class="arena_contact" />
+      <geom name="r11_cup1_w4" type="box" pos="-0.093723 0.087169 0.095300" size="0.002000 0.013344 0.007500" xyaxes="-1.000000 0.000000 0 -0.000000 -1.000000 0" group="3" rgba="0.95 0.8 0.1 0.3" contype="2" conaffinity="1" friction="0.8 0.01 0.0002" class="arena_contact" />
+      <geom name="r11_cup1_w5" type="box" pos="-0.084995 0.066097 0.095300" size="0.002000 0.013344 0.007500" xyaxes="-0.707107 -0.707107 0 0.707107 -0.707107 0" group="3" rgba="0.95 0.8 0.1 0.3" contype="2" conaffinity="1" friction="0.8 0.01 0.0002" class="arena_contact" />
+      <geom name="r11_cup1_w6" type="box" pos="-0.063923 0.057369 0.095300" size="0.002000 0.013344 0.007500" xyaxes="-0.000000 -1.000000 0 1.000000 -0.000000 0" group="3" rgba="0.95 0.8 0.1 0.3" contype="2" conaffinity="1" friction="0.8 0.01 0.0002" class="arena_contact" />
+      <geom name="r11_cup1_w7" type="box" pos="-0.042851 0.066097 0.095300" size="0.002000 0.013344 0.007500" xyaxes="0.707107 -0.707107 0 0.707107 0.707107 0" group="3" rgba="0.95 0.8 0.1 0.3" contype="2" conaffinity="1" friction="0.8 0.01 0.0002" class="arena_contact" />
+      <geom name="r11_cup2_floor" type="cylinder" pos="0.027828 0.110593 0.084800" size="0.029 0.003" group="3" rgba="0.95 0.8 0.1 0.4" contype="2" conaffinity="1" friction="1.2 0.015 0.0005" class="arena_contact" />
+      <geom name="r11_cup2_w0" type="box" pos="0.057628 0.110593 0.095300" size="0.002000 0.013344 0.007500" xyaxes="1.000000 0.000000 0 -0.000000 1.000000 0" group="3" rgba="0.95 0.8 0.1 0.3" contype="2" conaffinity="1" friction="0.8 0.01 0.0002" class="arena_contact" />
+      <geom name="r11_cup2_w1" type="box" pos="0.048900 0.131665 0.095300" size="0.002000 0.013344 0.007500" xyaxes="0.707107 0.707107 0 -0.707107 0.707107 0" group="3" rgba="0.95 0.8 0.1 0.3" contype="2" conaffinity="1" friction="0.8 0.01 0.0002" class="arena_contact" />
+      <geom name="r11_cup2_w2" type="box" pos="0.027828 0.140393 0.095300" size="0.002000 0.013344 0.007500" xyaxes="0.000000 1.000000 0 -1.000000 0.000000 0" group="3" rgba="0.95 0.8 0.1 0.3" contype="2" conaffinity="1" friction="0.8 0.01 0.0002" class="arena_contact" />
+      <geom name="r11_cup2_w3" type="box" pos="0.006756 0.131665 0.095300" size="0.002000 0.013344 0.007500" xyaxes="-0.707107 0.707107 0 -0.707107 -0.707107 0" group="3" rgba="0.95 0.8 0.1 0.3" contype="2" conaffinity="1" friction="0.8 0.01 0.0002" class="arena_contact" />
+      <geom name="r11_cup2_w4" type="box" pos="-0.001972 0.110593 0.095300" size="0.002000 0.013344 0.007500" xyaxes="-1.000000 0.000000 0 -0.000000 -1.000000 0" group="3" rgba="0.95 0.8 0.1 0.3" contype="2" conaffinity="1" friction="0.8 0.01 0.0002" class="arena_contact" />
+      <geom name="r11_cup2_w5" type="box" pos="0.006756 0.089521 0.095300" size="0.002000 0.013344 0.007500" xyaxes="-0.707107 -0.707107 0 0.707107 -0.707107 0" group="3" rgba="0.95 0.8 0.1 0.3" contype="2" conaffinity="1" friction="0.8 0.01 0.0002" class="arena_contact" />
+      <geom name="r11_cup2_w6" type="box" pos="0.027828 0.080793 0.095300" size="0.002000 0.013344 0.007500" xyaxes="-0.000000 -1.000000 0 1.000000 -0.000000 0" group="3" rgba="0.95 0.8 0.1 0.3" contype="2" conaffinity="1" friction="0.8 0.01 0.0002" class="arena_contact" />
+      <geom name="r11_cup2_w7" type="box" pos="0.048900 0.089521 0.095300" size="0.002000 0.013344 0.007500" xyaxes="0.707107 -0.707107 0 0.707107 0.707107 0" group="3" rgba="0.95 0.8 0.1 0.3" contype="2" conaffinity="1" friction="0.8 0.01 0.0002" class="arena_contact" />
+      <geom name="r11_cup3_floor" type="cylinder" pos="0.117696 0.080881 0.084800" size="0.029 0.003" group="3" rgba="0.95 0.8 0.1 0.4" contype="2" conaffinity="1" friction="1.2 0.015 0.0005" class="arena_contact" />
+      <geom name="r11_cup3_w0" type="box" pos="0.147496 0.080881 0.095300" size="0.002000 0.013344 0.007500" xyaxes="1.000000 0.000000 0 -0.000000 1.000000 0" group="3" rgba="0.95 0.8 0.1 0.3" contype="2" conaffinity="1" friction="0.8 0.01 0.0002" class="arena_contact" />
+      <geom name="r11_cup3_w1" type="box" pos="0.138768 0.101953 0.095300" size="0.002000 0.013344 0.007500" xyaxes="0.707107 0.707107 0 -0.707107 0.707107 0" group="3" rgba="0.95 0.8 0.1 0.3" contype="2" conaffinity="1" friction="0.8 0.01 0.0002" class="arena_contact" />
+      <geom name="r11_cup3_w2" type="box" pos="0.117696 0.110681 0.095300" size="0.002000 0.013344 0.007500" xyaxes="0.000000 1.000000 0 -1.000000 0.000000 0" group="3" rgba="0.95 0.8 0.1 0.3" contype="2" conaffinity="1" friction="0.8 0.01 0.0002" class="arena_contact" />
+      <geom name="r11_cup3_w3" type="box" pos="0.096624 0.101953 0.095300" size="0.002000 0.013344 0.007500" xyaxes="-0.707107 0.707107 0 -0.707107 -0.707107 0" group="3" rgba="0.95 0.8 0.1 0.3" contype="2" conaffinity="1" friction="0.8 0.01 0.0002" class="arena_contact" />
+      <geom name="r11_cup3_w4" type="box" pos="0.087896 0.080881 0.095300" size="0.002000 0.013344 0.007500" xyaxes="-1.000000 0.000000 0 -0.000000 -1.000000 0" group="3" rgba="0.95 0.8 0.1 0.3" contype="2" conaffinity="1" friction="0.8 0.01 0.0002" class="arena_contact" />
+      <geom name="r11_cup3_w5" type="box" pos="0.096624 0.059809 0.095300" size="0.002000 0.013344 0.007500" xyaxes="-0.707107 -0.707107 0 0.707107 -0.707107 0" group="3" rgba="0.95 0.8 0.1 0.3" contype="2" conaffinity="1" friction="0.8 0.01 0.0002" class="arena_contact" />
+      <geom name="r11_cup3_w6" type="box" pos="0.117696 0.051081 0.095300" size="0.002000 0.013344 0.007500" xyaxes="-0.000000 -1.000000 0 1.000000 -0.000000 0" group="3" rgba="0.95 0.8 0.1 0.3" contype="2" conaffinity="1" friction="0.8 0.01 0.0002" class="arena_contact" />
+      <geom name="r11_cup3_w7" type="box" pos="0.138768 0.059809 0.095300" size="0.002000 0.013344 0.007500" xyaxes="0.707107 -0.707107 0 0.707107 0.707107 0" group="3" rgba="0.95 0.8 0.1 0.3" contype="2" conaffinity="1" friction="0.8 0.01 0.0002" class="arena_contact" />
+
+      <!-- 3 Fixed tray cup floor center sites & optional virtual loaded-puck collision proxies (disabled during physics sim) -->
+      <site name="r11_tray_1" pos="-0.063923 0.087169 0.087800" size="0.005" rgba="1 0.85 0.1 0.9" />
+      <site name="r11_tray_2" pos="0.027828 0.110593 0.087800" size="0.005" rgba="1 0.85 0.1 0.9" />
+      <site name="r11_tray_3" pos="0.117696 0.080881 0.087800" size="0.005" rgba="1 0.85 0.1 0.9" />
+      <geom name="r11_tray_puck_1" type="cylinder" pos="-0.063923 0.087169 0.122800" size="0.025 0.035" group="3" rgba="0.9 0.2 0.2 0.4" contype="0" conaffinity="0" />
+      <geom name="r11_tray_puck_2" type="cylinder" pos="0.027828 0.110593 0.122800" size="0.025 0.035" group="3" rgba="0.2 0.4 0.9 0.4" contype="0" conaffinity="0" />
+      <geom name="r11_tray_puck_3" type="cylinder" pos="0.117696 0.080881 0.122800" size="0.025 0.035" group="3" rgba="0.2 0.8 0.3 0.4" contype="0" conaffinity="0" />
+
+      <!-- Side QR Wide-Angle Camera: HQ-USB-1080HD-1 (OV2775 2.8um, EFL=2.3mm, F/2.0, FOV=130±15° diag, TV Dist<12.2%, ObjDist=70cm-inf) -->
+      <!-- 4:3 MJPG 640x480 crop (matching jetson_vision/vision_config.json): sensor=4.032x3.024mm -> exact pinhole VFOV=66.64°, HFOV=82.52° -->
+      <site name="r11_qr_cam_site" pos="0.005125 -0.133786 0.108635" size="0.005" rgba="0.1 0.9 0.9 1" />
+      <camera name="r11_qr_cam" pos="0.005125 -0.133786 0.108635" xyaxes="-1 0 0 0 0 1" focal="0.0023 0.0023" sensorsize="0.004032 0.003024" resolution="640 480" />
+
+      <!-- Crane Link 1: Yaw Turntable (ID 5) -->
+      <body name="r11_yaw" pos="0.022000 -0.061305 0.074835">
+        <joint name="crane_yaw" type="hinge" axis="0 0 1" range="-280 115" damping="0.1" />
+        <inertial pos="0 0 0.12" mass="0.65" diaginertia="0.004 0.004 0.002" />
+        <geom name="r11_vis_yaw" type="mesh" mesh="r11_link1_yaw" rgba="0.72 0.76 0.80 1" contype="0" conaffinity="0" />
+        <geom name="r11_col_col" type="box" pos="-0.000000 0.000000 0.167500" size="0.014025 0.014025 0.125000" group="3" rgba="0.6 0.6 0.7 0.3" contype="4" conaffinity="0" />
+
+        <!-- Crane Link 2: Z Vertical Carriage (ID 7; positive = downward stroke; real Z_min=-64.0 mm -> -0.0086 m) -->
+        <body name="r11_z" pos="0 0 0" gravcomp="1">
+          <joint name="crane_z" type="slide" axis="0 0 -1" range="-0.0086 0.1552" damping="0.2" />
+          <inertial pos="0 0 0.22" mass="0.55" diaginertia="0.003 0.003 0.003" />
+          <geom name="r11_vis_z" type="mesh" mesh="r11_link2_z" rgba="0.14 0.42 0.56 1" contype="0" conaffinity="0" />
+
+          <!-- Crane Link 3: R Radial Extension Arm + MaixCAM + Claw Base (ID 6; +6.8 mm 2.5-tooth real zero -> tray_r=0.0 mm) -->
+          <body name="r11_r" pos="0.004151 0.005386 0" gravcomp="1">
+            <joint name="crane_r" type="slide" axis="0.610504 0.792013 0.000000" range="-0.0020 0.1420" damping="0.2" />
+            <inertial pos="0.012284 0.089646 0.167700" mass="0.35" diaginertia="0.002 0.002 0.002" />
+            <geom name="r11_vis_r" type="mesh" mesh="r11_link3_r" rgba="0.90 0.66 0.18 1" contype="0" conaffinity="0" />
+
+            <!-- Crane audit collision geometries (do not block workpieces: conaffinity=2 collides with tray proxies only) -->
+            <geom name="r11_col_rack" type="box" pos="-0.045357 0.008316 0.216700" size="0.100000 0.008000 0.015750" xyaxes="0.610504 0.792013 0 -0.792013 0.610504 0" group="3" rgba="0.95 0.5 0.1 0.45" contype="4" conaffinity="2" />
+            <geom name="r11_col_maix" type="box" pos="0.055917 0.152147 0.249050" size="0.041993 0.040405 0.032000" group="3" rgba="0.8 0.3 0.9 0.35" contype="4" conaffinity="2" />
+            <geom name="r11_col_claw_c" type="box" pos="0.012284 0.089646 0.167700" size="0.035814 0.032910 0.028050" group="3" rgba="0.9 0.2 0.2 0.35" contype="4" conaffinity="2" />
+
+            <!-- Exact circular jaw pocket center site & Downward MaixCAM Pro camera (+3.5 mm right, +5.0 mm fwd real-calibrated offset) -->
+            <site name="r11_grip_center" pos="0.057968 0.154809 0.092865" size="0.005" rgba="1 0.15 0.15 0.95" />
+            <site name="r11_maix_site" pos="0.063793 0.156632 0.214050" size="0.005" rgba="0.9 0.2 0.9 1" />
+            <camera name="r11_maix_cam" pos="0.063793 0.156632 0.214050" xyaxes="0.792013 -0.610504 0 0.610504 0.792013 0" fovy="58" />
+
+            <!-- Claw Link 4 & 5: Symmetrically Coupled Gear Fingers with Real Friction Contact Pads -->
+            <body name="r11_finger_left" pos="0.020204 0.083541 0.144100" gravcomp="1">
+              <joint name="claw_left" type="hinge" axis="0 0 1" range="-43 12" damping="0.15" armature="0.005" />
+              <inertial pos="0 0 -0.02" mass="0.03" diaginertia="0.0001 0.0001 0.0001" />
+              <geom name="r11_vis_fl" type="mesh" mesh="r11_link4_fl" rgba="0.92 0.94 0.96 1" contype="0" conaffinity="0" />
+              <geom name="r11_fl_pad0" type="box" pos="0.041984 0.054800 -0.051235" size="0.002500 0.004500 0.004250" xyaxes="0.248251 -0.968696 0 0.968696 0.248251 0" group="3" rgba="0.2 0.9 0.3 0.55" contype="8" conaffinity="1" friction="1.6 0.02 0.001" class="arena_contact" />
+              <geom name="r11_fl_pad1" type="box" pos="0.051228 0.060889 -0.051235" size="0.002500 0.004500 0.004250" xyaxes="0.792013 -0.610504 0 0.610504 0.792013 0" group="3" rgba="0.2 0.9 0.3 0.55" contype="8" conaffinity="1" friction="1.6 0.02 0.001" class="arena_contact" />
+              <geom name="r11_fl_pad2" type="box" pos="0.054763 0.071379 -0.051235" size="0.002500 0.004500 0.004250" xyaxes="0.999979 0.006528 0 -0.006528 0.999979 0" group="3" rgba="0.2 0.9 0.3 0.55" contype="8" conaffinity="1" friction="1.6 0.02 0.001" class="arena_contact" />
+            </body>
+            <body name="r11_finger_right" pos="-0.001339 0.100146 0.133150" gravcomp="1">
+              <joint name="claw_right" type="hinge" axis="0 0 1" range="-12 43" damping="0.15" armature="0.005" />
+              <inertial pos="0 0 -0.02" mass="0.03" diaginertia="0.0001 0.0001 0.0001" />
+              <geom name="r11_vis_fr" type="mesh" mesh="r11_link5_fr" rgba="0.86 0.90 0.94 1" contype="0" conaffinity="0" />
+              <geom name="r11_fr_pad0" type="box" pos="0.042307 0.054551 -0.040285" size="0.002500 0.004500 0.004250" xyaxes="-0.999979 -0.006528 0 0.006528 -0.999979 0" group="3" rgba="0.2 0.9 0.3 0.55" contype="8" conaffinity="1" friction="1.6 0.02 0.001" class="arena_contact" />
+              <geom name="r11_fr_pad1" type="box" pos="0.045842 0.065041 -0.040285" size="0.002500 0.004500 0.004250" xyaxes="-0.792013 0.610504 0 -0.610504 -0.792013 0" group="3" rgba="0.2 0.9 0.3 0.55" contype="8" conaffinity="1" friction="1.6 0.02 0.001" class="arena_contact" />
+              <geom name="r11_fr_pad2" type="box" pos="0.055086 0.071130 -0.040285" size="0.002500 0.004500 0.004250" xyaxes="-0.248251 0.968696 0 -0.968696 -0.248251 0" group="3" rgba="0.2 0.9 0.3 0.55" contype="8" conaffinity="1" friction="1.6 0.02 0.001" class="arena_contact" />
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+
+  <tendon>
+    <fixed name="claw_sym">
+      <joint joint="claw_left" coef="0.5" />
+      <joint joint="claw_right" coef="-0.5" />
+    </fixed>
+  </tendon>
+
+  <equality>
+    <joint name="claw_gear_couple" joint1="claw_right" joint2="claw_left" polycoef="0 -1 0 0 0" />
+  </equality>
+
+  <actuator>
+    <position name="act_car_x" joint="car_x" kp="35000" kv="500" />
+    <position name="act_car_y" joint="car_y" kp="35000" kv="500" />
+    <position name="act_car_yaw" joint="car_yaw" kp="4000" kv="25" />
+    <position name="act_crane_yaw" joint="crane_yaw" kp="400" kv="20" />
+    <position name="act_crane_z" joint="crane_z" kp="6000" kv="150" />
+    <position name="act_crane_r" joint="crane_r" kp="6000" kv="150" />
+    <position name="act_claw" tendon="claw_sym" kp="16.0" kv="0.50" forcerange="-2.5 2.5" />
+  </actuator>
+</mujocoinclude>

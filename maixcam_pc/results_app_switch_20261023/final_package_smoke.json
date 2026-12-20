@@ -1,0 +1,46 @@
+{
+  "frames": 32,
+  "result_acks": 32,
+  "elapsed_s": 1.1008539000031305,
+  "recorded_frames": 32,
+  "continuous": true,
+  "stopped_by_request": true,
+  "connection": {
+    "pc_local_address": [
+      "192.168.137.1",
+      12073
+    ],
+    "pc_peer_address": [
+      "192.168.137.61",
+      9100
+    ],
+    "device_server_address": [
+      "192.168.137.61",
+      9100
+    ],
+    "device_client_address": [
+      "192.168.137.1",
+      12073
+    ]
+  },
+  "camera_buffers": 3,
+  "pipeline_fps": 29.06834412805278,
+  "resolution": [
+    320,
+    240
+  ],
+  "mode": "green",
+  "opencv_threads": 1,
+  "opencv": "5.0.0",
+  "source_sha256": "5aacbed3906bd8e5ef455ea9f940ce85425fa2a3872f0fd8fbec9dd7d5499976",
+  "mean_decode_ms": 0.4828656249173946,
+  "mean_algorithm_ms": 0.8298937493691483,
+  "mean_device_cycle_ms": 32.24016124988793,
+  "median_device_cycle_ms": 31.10871999979281,
+  "p95_device_cycle_ms": 41.497333999905095,
+  "max_device_cycle_ms": 47.16527999971731,
+  "steady_mean_device_cycle_ms": 32.98823454534531,
+  "steady_p95_device_cycle_ms": 43.327793999742426,
+  "green_detected_frames": 32,
+  "latency_note": "Device cycle is camera read + encode + transmit + PC processing + returned result; sensor exposure/queued-frame age not measured."
+}

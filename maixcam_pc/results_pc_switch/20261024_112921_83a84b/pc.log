@@ -1,0 +1,17 @@
+PC_CONNECTED {"kind": "ready", "width": 320, "height": 240, "camera_buffers": 1, "supports_stop": true, "camera_fps_requested": 60, "capture_format": "yuv", "coalesce_frames": true, "wire_format": "jpeg", "uart": {"enabled": false, "device": null, "baud": 115200, "color": "green", "echo_test": false, "format": "xaut-unit2-15bytes"}, "server_address": ["192.168.137.61", 9100], "client_address": ["192.168.137.1", 2346]}
+Traceback (most recent call last):
+  File "D:\Document\Project\工训赛\maixcam_pc\pc_client.py", line 272, in <module>
+    main()
+  File "D:\Document\Project\工训赛\maixcam_pc\pc_client.py", line 164, in main
+    ack = receive_json(conn)
+          ^^^^^^^^^^^^^^^^^^
+  File "D:\Document\Project\工训赛\maixcam_pc\protocol.py", line 39, in receive_json
+    return json.loads(receive_bytes(sock))
+                      ^^^^^^^^^^^^^^^^^^^
+  File "D:\Document\Project\工训赛\maixcam_pc\protocol.py", line 22, in receive_bytes
+    size, = struct.unpack('!I', read_exact(sock, 4))
+                                ^^^^^^^^^^^^^^^^^^^
+  File "D:\Document\Project\工训赛\maixcam_pc\protocol.py", line 10, in read_exact
+    part = sock.recv(size - len(chunks))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。

@@ -1,0 +1,13 @@
+Summary:
+[0] carveout heap size:110100480 bytes, used:0 bytes
+usage rate:0%, memory usage peak 56606720 bytes
+
+Details:
+         heap_id   alloc_buf_size         phy_addr         kmap_cnt      buffer name
+
+
+minimum ion allocate unit = 4096
+free memory regions:
+         heap_id            start              end           length
+               0         89500000         8fe00000        110100480
+

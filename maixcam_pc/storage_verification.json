@@ -1,0 +1,34 @@
+{
+  "sessions_tested": [
+    {
+      "mode": "full",
+      "frames": 37
+    },
+    {
+      "mode": "summary",
+      "frames": 37
+    },
+    {
+      "mode": "summary",
+      "frames": 37
+    },
+    {
+      "mode": "summary",
+      "frames": 37
+    },
+    {
+      "mode": "summary",
+      "frames": 37
+    }
+  ],
+  "retained_files": 3,
+  "retained_bytes": 5682,
+  "retained_paths": [
+    "D:\\Document\\Project\\工训赛\\maixcam_pc\\results_pc_switch\\20261024_111324_37e971\\results.json",
+    "D:\\Document\\Project\\工训赛\\maixcam_pc\\results_pc_switch\\20261024_111327_404927\\results.json",
+    "D:\\Document\\Project\\工训赛\\maixcam_pc\\results_pc_switch\\20261024_111329_a37b0f\\results.json"
+  ],
+  "debug_opt_in_pass": true,
+  "summary_default_pass": true,
+  "retention_three_pass": true
+}

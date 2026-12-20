@@ -1,0 +1,150 @@
+{
+  "timestamp": "2026-12-19 18:10:09",
+  "zero_definition": "Yaw=0°(发车对角), R=0mm(蓝轮对前第2凹陷/2.5齿), Z=0mm(指底抵托盘口)",
+  "confirmed_ranges": {
+    "yaw": {
+      "min": null,
+      "max": null,
+      "span": null
+    },
+    "r": {
+      "min": null,
+      "max": null,
+      "span": null
+    },
+    "z": {
+      "min": null,
+      "max": null,
+      "span": null
+    },
+    "claw": {
+      "min": null,
+      "max": null,
+      "span": null
+    }
+  },
+  "confirmed_endpoints": {},
+  "stage_positions": {
+    "z_min": -50.0,
+    "z_max": 40.0,
+    "r_min": -0.05,
+    "r_max": 141.97,
+    "yaw_min": -285.01,
+    "yaw_max": 120.25,
+    "claw_min": 1465.0,
+    "claw_max": 2265.0,
+    "r_out": 60.0,
+    "yaw_work": -240.0,
+    "z_up": -50.0,
+    "r_back": -0.02
+  },
+  "envelope_0x36": {
+    "yaw": {
+      "min": 0.0,
+      "max": 0.01,
+      "span": 0.01
+    },
+    "r": {
+      "min": -0.01,
+      "max": 0.01,
+      "span": 0.02
+    },
+    "z": {
+      "min": -78.02,
+      "max": -0.01,
+      "span": 78.01
+    },
+    "claw": {
+      "min": 2240.0,
+      "max": 2240.0,
+      "span": 0.0
+    }
+  },
+  "stages": [
+    {
+      "index": 1,
+      "key": "z_min",
+      "name": "测 7号 Z 最顶端点 (实测-54mm,高于托盘物块+4mm)",
+      "status": "⏭ 已跳过",
+      "recorded": "(跳过)"
+    },
+    {
+      "index": 2,
+      "key": "yaw_work",
+      "name": "转至工作侧悬空 (-160°避开托盘与车尾)",
+      "status": "待测量",
+      "recorded": "上次 -240°"
+    },
+    {
+      "index": 3,
+      "key": "r_out",
+      "name": "R 伸出≥68mm避开底盘上板 (准备测Z最底)",
+      "status": "待测量",
+      "recorded": "上次 60mm"
+    },
+    {
+      "index": 4,
+      "key": "z_max",
+      "name": "测 7号 Z 最底端点 (工作侧往下至地面/限位)",
+      "status": "待测量",
+      "recorded": "上次 40mm"
+    },
+    {
+      "index": 5,
+      "key": "z_up",
+      "name": "Z 升回安全顶 (准备测 R & Yaw)",
+      "status": "待测量",
+      "recorded": "上次 -50mm"
+    },
+    {
+      "index": 6,
+      "key": "r_min",
+      "name": "测 6号 R 缩回端点 (往里缩至限位)",
+      "status": "待测量",
+      "recorded": "上次 -0.05mm"
+    },
+    {
+      "index": 7,
+      "key": "r_max",
+      "name": "测 6号 R 伸出端点 (往外伸至限位)",
+      "status": "待测量",
+      "recorded": "上次 141.97mm"
+    },
+    {
+      "index": 8,
+      "key": "r_back",
+      "name": "R 缩回安全位 (准备双向测 Yaw)",
+      "status": "待测量",
+      "recorded": "上次 -0.02mm"
+    },
+    {
+      "index": 9,
+      "key": "yaw_min",
+      "name": "测 5号 Yaw 负向极限 (注意线束拉紧)",
+      "status": "待测量",
+      "recorded": "上次 -285.01°"
+    },
+    {
+      "index": 10,
+      "key": "yaw_max",
+      "name": "测 5号 Yaw 正向极限 (约+120°线束约束)",
+      "status": "待测量",
+      "recorded": "上次 120.25°"
+    },
+    {
+      "index": 11,
+      "key": "claw_min",
+      "name": "测夹爪 夹紧极限 (ZP25S 实测 1465us)",
+      "status": "待测量",
+      "recorded": "上次 1465us"
+    },
+    {
+      "index": 12,
+      "key": "claw_max",
+      "name": "测夹爪 大张极限 (ZP25S 实测 2265us)",
+      "status": "待测量",
+      "recorded": "上次 2265us"
+    }
+  ],
+  "extra_marked_points": []
+}

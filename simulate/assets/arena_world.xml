@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="CUMT Logistics Qualifying Arena">
+  <!--Generated from common/arena_config.yaml.-->
+  <option timestep="0.002" gravity="0 0 -9.81" integrator="implicitfast" iterations="80" cone="elliptic">
+    <flag multiccd="enable" />
+  </option>
+  <visual>
+    <global offwidth="2200" offheight="2200" azimuth="-40" elevation="-48" />
+    <quality numslices="64" offsamples="4" />
+    <headlight active="0" />
+  </visual>
+  <include file="arena_elements.xml" />
+</mujoco>

@@ -1,0 +1,91 @@
+{
+  "maixpy": "4.10.3",
+  "opencv": "4.9.0",
+  "tests": [
+    {
+      "resolution": [
+        320,
+        240
+      ],
+      "phase": "capture",
+      "frames": 60,
+      "elapsed_s": 1.008,
+      "pipeline_fps": 59.52,
+      "algorithm_ms_mean": 0.03,
+      "algorithm_ms_p95": 0.03,
+      "last_result": null
+    },
+    {
+      "resolution": [
+        320,
+        240
+      ],
+      "phase": "maix_lab_blobs",
+      "frames": 30,
+      "elapsed_s": 1.34,
+      "pipeline_fps": 22.38,
+      "algorithm_ms_mean": 40.11,
+      "algorithm_ms_p95": 48.98,
+      "last_result": 3
+    },
+    {
+      "resolution": [
+        320,
+        240
+      ],
+      "phase": "opencv_hsv_blobs",
+      "frames": 30,
+      "elapsed_s": 6.443,
+      "pipeline_fps": 4.66,
+      "algorithm_ms_mean": 210.98,
+      "algorithm_ms_p95": 225.26,
+      "last_result": [
+        [],
+        [],
+        [
+          [
+            65.0,
+            220.5
+          ],
+          [
+            306.22637939453125,
+            193.70755004882812
+          ],
+          [
+            305.0,
+            16.0
+          ]
+        ]
+      ]
+    },
+    {
+      "resolution": [
+        320,
+        240
+      ],
+      "phase": "opencv_hough_circles",
+      "frames": 10,
+      "elapsed_s": 1.445,
+      "pipeline_fps": 6.92,
+      "algorithm_ms_mean": 141.66,
+      "algorithm_ms_p95": 294.78,
+      "last_result": 0
+    },
+    {
+      "resolution": [
+        320,
+        240
+      ],
+      "phase": "opencv_qr",
+      "frames": 10,
+      "elapsed_s": 20.824,
+      "pipeline_fps": 0.48,
+      "algorithm_ms_mean": 2076.82,
+      "algorithm_ms_p95": 2359.46,
+      "last_result": ""
+    }
+  ],
+  "errors": [
+    "Traceback (most recent call last):\n  File \"/tmp/codex_maixcam_benchmark.py\", line 38, in <module>\n    cam = camera.Camera(width, height, fps=60)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: : Runtime error: camera open failed\n\n\n"
+  ]
+}

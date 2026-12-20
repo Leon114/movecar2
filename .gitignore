@@ -1,0 +1,57 @@
+# Environments & local package caches
+simulate/.conda/
+maixcam_pc/.packages/
+maixcam_pc/.packaging_tools/
+jetson_vision/maixcam_pc/.packages/
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Temporary / backup archives
+/tmp/
+/movecar2.zip
+
+# Large vendor docs, raw SolidWorks CAD, and duplicate upstream repos (>100MB / non-code)
+/Document/
+/model/
+/upstream/
+/开源方案/
+/jetson_diagnostics/
+/simulate/assets/Car/
+/simulate/assets/整车R11.zip
+/simulate/assets/meshes/r11/
+/simulate/assets/meshes/crane/
+
+# STM32 intermediate build artifacts (keep final .hex firmware images)
+movecar2/DebugConfig/
+movecar2/Out/*.o
+movecar2/Out/*.d
+movecar2/Out/*.axf
+movecar2/Out/*.elf
+movecar2/Out/*.map
+movecar2/Out/*.lnp
+movecar2/Out/*.dep
+movecar2/Out/*.htm
+movecar2/Out/*.bin
+movecar2/Out/*.log
+movecar2/Out/*.iex
+*.uvguix.*
+
+# Secrets, host keys, and unrelated personal/innovation-project documents
+*known_hosts*
+*.pem
+*.key
+.env
+.env.*
+/中期报告.docx
+/基于多模态矿井救援机器人智能感知与检测技术.doc
+/大创申报内容.md
+/省级校企合作大创项目中期报告.docx
+/省级校企合作大创项目中期汇报.pptx
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini

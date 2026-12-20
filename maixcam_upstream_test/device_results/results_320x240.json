@@ -1,0 +1,354 @@
+{
+  "source_sha256": "5aacbed3906bd8e5ef455ea9f940ce85425fa2a3872f0fd8fbec9dd7d5499976",
+  "resolution": [
+    320,
+    240
+  ],
+  "camera_fps_requested": 30,
+  "opencv": "4.9.0",
+  "numpy": "1.25.0",
+  "int0_alias_added": false,
+  "mode": "unchanged upstream main with IO adapters; no real UART",
+  "stages_completed": 9,
+  "rows": [
+    {
+      "unit": 1,
+      "target": 1,
+      "frames": 5,
+      "camera_reads": 5,
+      "elapsed_s": 1.309408600000097,
+      "loop_fps": 3.8185177644316903,
+      "packets": [],
+      "calls": [
+        {
+          "name": "color_blocks_position_WL",
+          "color": "red",
+          "returned_target": false,
+          "ms": 464.96460000003026
+        },
+        {
+          "name": "color_blocks_position_WL",
+          "color": "red",
+          "returned_target": false,
+          "ms": 181.10212000010506
+        },
+        {
+          "name": "color_blocks_position_WL",
+          "color": "red",
+          "returned_target": false,
+          "ms": 183.98963999993612
+        },
+        {
+          "name": "color_blocks_position_WL",
+          "color": "red",
+          "returned_target": false,
+          "ms": 181.87055999987933
+        },
+        {
+          "name": "color_blocks_position_WL",
+          "color": "red",
+          "returned_target": false,
+          "ms": 178.54732000000695
+        }
+      ]
+    },
+    {
+      "unit": 2,
+      "target": 1,
+      "frames": 5,
+      "camera_reads": 5,
+      "elapsed_s": 0.9839992399997755,
+      "loop_fps": 5.08130473759425,
+      "packets": [],
+      "calls": [
+        {
+          "name": "color_blocks_position_WL",
+          "color": "red",
+          "returned_target": false,
+          "ms": 177.12559999995392
+        },
+        {
+          "name": "color_blocks_position_WL",
+          "color": "red",
+          "returned_target": false,
+          "ms": 182.14532000001782
+        },
+        {
+          "name": "color_blocks_position_WL",
+          "color": "red",
+          "returned_target": false,
+          "ms": 178.6538799999562
+        },
+        {
+          "name": "color_blocks_position_WL",
+          "color": "red",
+          "returned_target": false,
+          "ms": 180.62431999987894
+        },
+        {
+          "name": "color_blocks_position_WL",
+          "color": "red",
+          "returned_target": false,
+          "ms": 183.8175999998839
+        }
+      ]
+    },
+    {
+      "unit": 2,
+      "target": 2,
+      "frames": 5,
+      "camera_reads": 5,
+      "elapsed_s": 0.7365665999998328,
+      "loop_fps": 6.788252413293157,
+      "packets": [],
+      "calls": [
+        {
+          "name": "color_blocks_position_WL",
+          "color": "green",
+          "error": "ValueError: max() arg is an empty sequence",
+          "ms": 144.4800799999939
+        },
+        {
+          "name": "color_blocks_position_WL",
+          "color": "green",
+          "error": "ValueError: max() arg is an empty sequence",
+          "ms": 136.72399999995832
+        },
+        {
+          "name": "color_blocks_position_WL",
+          "color": "green",
+          "error": "ValueError: max() arg is an empty sequence",
+          "ms": 141.0179199999675
+        },
+        {
+          "name": "color_blocks_position_WL",
+          "color": "green",
+          "error": "ValueError: max() arg is an empty sequence",
+          "ms": 132.7504000000772
+        },
+        {
+          "name": "color_blocks_position_WL",
+          "color": "green",
+          "error": "ValueError: max() arg is an empty sequence",
+          "ms": 121.73003999987486
+        }
+      ]
+    },
+    {
+      "unit": 2,
+      "target": 3,
+      "frames": 5,
+      "camera_reads": 5,
+      "elapsed_s": 0.7577599200001259,
+      "loop_fps": 6.59839596689037,
+      "packets": [],
+      "calls": [
+        {
+          "name": "color_blocks_position_WL",
+          "color": "blue",
+          "returned_target": false,
+          "ms": 136.0543600001165
+        },
+        {
+          "name": "color_blocks_position_WL",
+          "color": "blue",
+          "returned_target": false,
+          "ms": 139.82411999995747
+        },
+        {
+          "name": "color_blocks_position_WL",
+          "color": "blue",
+          "returned_target": false,
+          "ms": 131.44224000006943
+        },
+        {
+          "name": "color_blocks_position_WL",
+          "color": "blue",
+          "returned_target": false,
+          "ms": 135.15120000010938
+        },
+        {
+          "name": "color_blocks_position_WL",
+          "color": "blue",
+          "returned_target": false,
+          "ms": 145.61188000016045
+        }
+      ]
+    },
+    {
+      "unit": 3,
+      "target": 1,
+      "frames": 5,
+      "camera_reads": 5,
+      "elapsed_s": 3.8204871200000525,
+      "loop_fps": 1.3087336360395665,
+      "packets": [],
+      "calls": [
+        {
+          "name": "color_circle_position",
+          "color": null,
+          "returned_target": false,
+          "ms": 779.5125999998618
+        },
+        {
+          "name": "color_circle_position",
+          "color": null,
+          "returned_target": false,
+          "ms": 756.9629199999781
+        },
+        {
+          "name": "color_circle_position",
+          "color": null,
+          "returned_target": false,
+          "ms": 724.2142000000058
+        },
+        {
+          "name": "color_circle_position",
+          "color": null,
+          "returned_target": false,
+          "ms": 745.247640000116
+        },
+        {
+          "name": "color_circle_position",
+          "color": null,
+          "returned_target": false,
+          "ms": 747.1547599998303
+        }
+      ]
+    },
+    {
+      "unit": 4,
+      "target": 1,
+      "frames": 5,
+      "camera_reads": 5,
+      "elapsed_s": 0.7666052800000216,
+      "loop_fps": 6.522261365066334,
+      "packets": [],
+      "calls": [
+        {
+          "name": "color_blocks_position_WL",
+          "color": "blue",
+          "returned_target": false,
+          "ms": 141.08983999994962
+        },
+        {
+          "name": "color_blocks_position_WL",
+          "color": "blue",
+          "returned_target": false,
+          "ms": 135.62868000008166
+        },
+        {
+          "name": "color_blocks_position_WL",
+          "color": "blue",
+          "returned_target": false,
+          "ms": 137.83827999986897
+        },
+        {
+          "name": "color_blocks_position_WL",
+          "color": "blue",
+          "returned_target": false,
+          "ms": 135.30463999995845
+        },
+        {
+          "name": "color_blocks_position_WL",
+          "color": "blue",
+          "returned_target": false,
+          "ms": 139.2499199998838
+        }
+      ]
+    },
+    {
+      "unit": 5,
+      "target": 1,
+      "frames": 5,
+      "camera_reads": 5,
+      "elapsed_s": 3.8033752000001186,
+      "loop_fps": 1.3146218127519589,
+      "packets": [],
+      "calls": [
+        {
+          "name": "color_circle_position",
+          "color": null,
+          "returned_target": false,
+          "ms": 754.3615600000066
+        },
+        {
+          "name": "color_circle_position",
+          "color": null,
+          "returned_target": false,
+          "ms": 751.5448399999514
+        },
+        {
+          "name": "color_circle_position",
+          "color": null,
+          "returned_target": false,
+          "ms": 741.438560000006
+        },
+        {
+          "name": "color_circle_position",
+          "color": null,
+          "returned_target": false,
+          "ms": 727.1603200001664
+        },
+        {
+          "name": "color_circle_position",
+          "color": null,
+          "returned_target": false,
+          "ms": 762.0169200001783
+        }
+      ]
+    },
+    {
+      "unit": 8,
+      "target": 1,
+      "frames": 5,
+      "camera_reads": 5,
+      "elapsed_s": 0.7807716800000435,
+      "loop_fps": 6.403920797946618,
+      "packets": [],
+      "calls": [
+        {
+          "name": "color_blocks_position_WL",
+          "color": "blue",
+          "returned_target": false,
+          "ms": 150.26800000009644
+        },
+        {
+          "name": "color_blocks_position_WL",
+          "color": "blue",
+          "returned_target": false,
+          "ms": 149.3286799998259
+        },
+        {
+          "name": "color_blocks_position_WL",
+          "color": "blue",
+          "returned_target": false,
+          "ms": 139.04260000003887
+        },
+        {
+          "name": "color_blocks_position_WL",
+          "color": "blue",
+          "returned_target": false,
+          "ms": 142.0084000001225
+        },
+        {
+          "name": "color_blocks_position_WL",
+          "color": "blue",
+          "returned_target": false,
+          "ms": 146.03039999997236
+        }
+      ]
+    },
+    {
+      "unit": 9,
+      "target": 1,
+      "frames": 3,
+      "camera_reads": 6,
+      "elapsed_s": 5.417220319999842,
+      "loop_fps": 0.5537895493975566,
+      "packets": [],
+      "calls": []
+    }
+  ],
+  "errors": []
+}

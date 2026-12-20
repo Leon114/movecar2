@@ -1,0 +1,20 @@
+{
+  "test": "disconnect_before_result",
+  "ready": {
+    "kind": "ready",
+    "width": 320,
+    "height": 240,
+    "camera_buffers": 3,
+    "server_address": [
+      "192.168.137.61",
+      9100
+    ],
+    "client_address": [
+      "192.168.137.1",
+      3868
+    ]
+  },
+  "received_first_frame": true,
+  "jpeg_bytes": 11356,
+  "action": "close_without_sending_result"
+}

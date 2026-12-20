@@ -1,0 +1,66 @@
+{
+  "runs": [
+    {
+      "name": "cycle1",
+      "frames": 600,
+      "acks": 600,
+      "green_hits": 600,
+      "mean_ms": 32.47582386666712,
+      "p95_ms": 45.35967999995023,
+      "fps": 29.37433661732739,
+      "memory": [
+        [
+          "before_camera",
+          "0"
+        ],
+        [
+          "after_camera",
+          "0"
+        ]
+      ],
+      "menu_restored": true
+    },
+    {
+      "name": "cycle2",
+      "frames": 120,
+      "acks": 120,
+      "green_hits": 120,
+      "mean_ms": 31.948880333339957,
+      "p95_ms": 36.65978799990626,
+      "fps": 29.82292266875836,
+      "memory": [
+        [
+          "before_camera",
+          "0"
+        ],
+        [
+          "after_camera",
+          "0"
+        ]
+      ],
+      "menu_restored": true
+    },
+    {
+      "name": "cycle3",
+      "frames": 120,
+      "acks": 120,
+      "green_hits": 120,
+      "mean_ms": 32.125735333342696,
+      "p95_ms": 36.030112000059944,
+      "fps": 29.609008600072002,
+      "memory": [
+        [
+          "before_camera",
+          "0"
+        ],
+        [
+          "after_camera",
+          "0"
+        ]
+      ],
+      "menu_restored": true
+    }
+  ],
+  "disconnect_cleanup_ok": true,
+  "total_pipeline_frames": 840
+}

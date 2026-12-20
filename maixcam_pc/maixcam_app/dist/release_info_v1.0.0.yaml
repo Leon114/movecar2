@@ -1,0 +1,24 @@
+app_info:
+  author: lxy
+  desc: Wi-Fi camera streaming with PC start-stop control and optional UART forwarding
+  desc[zh]: 相机独立启动，电脑控制采集，可选坐标串口转发
+  files:
+    README.md: README.md
+    app.yaml: app.yaml
+    app_transport.py: app_transport.py
+    config.json: config.json
+    device_server.py: device_server.py
+    main.py: main.py
+    protocol.py: protocol.py
+    uart_forward.py: uart_forward.py
+    uart_packet.py: uart_packet.py
+  icon: ''
+  id: maixcam_pc_offload
+  name: PC Vision
+  name[zh]: 电脑协同视觉
+  version: 1.0.0
+date: '2026-10-23 23:34:11'
+filename: maixcam_pc_offload_v1.0.0.zip
+filesize: 9402
+path: D:\Document\Project\工训赛\maixcam_pc\maixcam_app\dist\maixcam_pc_offload_v1.0.0.zip
+sha256sum: c5f4eb9273fd8a8beea3dd0a9849563e8c0c3d3e846ee1f3162f567a02ee183a

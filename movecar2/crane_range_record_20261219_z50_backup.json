@@ -1,0 +1,247 @@
+{
+  "timestamp": "2026-12-19 14:18:03",
+  "zero_definition": "Yaw=0°(发车对角), R=0mm(蓝轮对前第2凹陷/2.5齿), Z=0mm(指底抵托盘口)",
+  "confirmed_ranges": {
+    "yaw": {
+      "min": -285.01,
+      "max": 120.25,
+      "span": 405.26
+    },
+    "r": {
+      "min": -0.05,
+      "max": 141.97,
+      "span": 142.02
+    },
+    "z": {
+      "min": -50.0,
+      "max": 40.0,
+      "span": 90.0
+    },
+    "claw": {
+      "min": 1465.0,
+      "max": 2265.0,
+      "span": 800.0
+    }
+  },
+  "confirmed_endpoints": {
+    "z_min": {
+      "key": "z_min",
+      "name": "测 7号 Z 最顶端点 (先离托盘往上走)",
+      "axis": "z",
+      "value": -50.0,
+      "unit": "mm",
+      "yaw": -0.01,
+      "r": 0.01,
+      "z": -50.0,
+      "claw": 1550.0,
+      "time": "14:06:19"
+    },
+    "z_max": {
+      "key": "z_max",
+      "name": "测 7号 Z 最底端点 (往下直至限位/地面)",
+      "axis": "z",
+      "value": 40.0,
+      "unit": "mm",
+      "yaw": -240.01,
+      "r": 60.0,
+      "z": 40.0,
+      "claw": 1550.0,
+      "time": "14:10:58"
+    },
+    "r_min": {
+      "key": "r_min",
+      "name": "测 6号 R 缩回端点 (往里缩至限位)",
+      "axis": "r",
+      "value": -0.05,
+      "unit": "mm",
+      "yaw": -240.01,
+      "r": -0.05,
+      "z": -50.0,
+      "claw": 1550.0,
+      "time": "14:12:34"
+    },
+    "r_max": {
+      "key": "r_max",
+      "name": "测 6号 R 伸出端点 (往外伸至限位)",
+      "axis": "r",
+      "value": 141.97,
+      "unit": "mm",
+      "yaw": -240.01,
+      "r": 141.97,
+      "z": -50.0,
+      "claw": 1550.0,
+      "time": "14:13:28"
+    },
+    "yaw_min": {
+      "key": "yaw_min",
+      "name": "测 5号 Yaw 负向极限 (注意线束拉紧)",
+      "axis": "yaw",
+      "value": -285.01,
+      "unit": "°",
+      "yaw": -285.01,
+      "r": -0.03,
+      "z": -50.0,
+      "claw": 1550.0,
+      "time": "14:15:00"
+    },
+    "yaw_max": {
+      "key": "yaw_max",
+      "name": "测 5号 Yaw 正向极限 (跨过0°注意线束)",
+      "axis": "yaw",
+      "value": 120.25,
+      "unit": "°",
+      "yaw": 120.25,
+      "r": -0.02,
+      "z": -50.0,
+      "claw": 1550.0,
+      "time": "14:15:31"
+    },
+    "claw_min": {
+      "key": "claw_min",
+      "name": "测夹爪 夹紧极限 (逐步减脉宽)",
+      "axis": "claw",
+      "value": 1465.0,
+      "unit": "us",
+      "yaw": 120.25,
+      "r": -0.03,
+      "z": -50.0,
+      "claw": 1465.0,
+      "time": "14:17:31"
+    },
+    "claw_max": {
+      "key": "claw_max",
+      "name": "测夹爪 大张极限 (逐步增脉宽)",
+      "axis": "claw",
+      "value": 2265.0,
+      "unit": "us",
+      "yaw": 120.25,
+      "r": -0.02,
+      "z": -50.0,
+      "claw": 2265.0,
+      "time": "14:18:03"
+    }
+  },
+  "stage_positions": {
+    "z_min": -50.0,
+    "r_out": 60.0,
+    "yaw_work": -240.0,
+    "z_max": 40.0,
+    "z_up": -50.0,
+    "r_min": -0.05,
+    "r_max": 141.97,
+    "r_back": -0.02,
+    "yaw_min": -285.01,
+    "yaw_max": 120.25,
+    "claw_min": 1465.0,
+    "claw_max": 2265.0
+  },
+  "envelope_0x36": {
+    "yaw": {
+      "min": -285.27,
+      "max": 120.71,
+      "span": 405.98
+    },
+    "r": {
+      "min": -0.05,
+      "max": 141.98,
+      "span": 142.03
+    },
+    "z": {
+      "min": -50.06,
+      "max": 40.11,
+      "span": 90.17
+    },
+    "claw": {
+      "min": 1465.0,
+      "max": 2265.0,
+      "span": 800.0
+    }
+  },
+  "stages": [
+    {
+      "index": 1,
+      "key": "z_min",
+      "name": "测 7号 Z 最顶端点 (先离托盘往上走)",
+      "status": "✔ 已记录",
+      "recorded": "-50mm (Y=-0.01 R=0.01 Z=-50.0)"
+    },
+    {
+      "index": 2,
+      "key": "yaw_work",
+      "name": "转至工作侧悬空 (防测Z底撞托盘)",
+      "status": "✔ 已到位",
+      "recorded": "到位 -240°"
+    },
+    {
+      "index": 3,
+      "key": "r_out",
+      "name": "R 略探出避开车体 (准备测Z最底)",
+      "status": "✔ 已到位",
+      "recorded": "到位 60mm"
+    },
+    {
+      "index": 4,
+      "key": "z_max",
+      "name": "测 7号 Z 最底端点 (往下直至限位/地面)",
+      "status": "✔ 已记录",
+      "recorded": "40mm (Y=-240.01 R=60.0 Z=40.0)"
+    },
+    {
+      "index": 5,
+      "key": "z_up",
+      "name": "Z 升回安全顶 (准备测 R & Yaw)",
+      "status": "✔ 已到位",
+      "recorded": "到位 -50mm"
+    },
+    {
+      "index": 6,
+      "key": "r_min",
+      "name": "测 6号 R 缩回端点 (往里缩至限位)",
+      "status": "✔ 已记录",
+      "recorded": "-0.05mm (Y=-240.01 R=-0.05 Z=-50.0)"
+    },
+    {
+      "index": 7,
+      "key": "r_max",
+      "name": "测 6号 R 伸出端点 (往外伸至限位)",
+      "status": "✔ 已记录",
+      "recorded": "141.97mm (Y=-240.01 R=141.97 Z=-50.0)"
+    },
+    {
+      "index": 8,
+      "key": "r_back",
+      "name": "R 缩回安全位 (准备双向测 Yaw)",
+      "status": "✔ 已到位",
+      "recorded": "到位 -0.02mm"
+    },
+    {
+      "index": 9,
+      "key": "yaw_min",
+      "name": "测 5号 Yaw 负向极限 (注意线束拉紧)",
+      "status": "✔ 已记录",
+      "recorded": "-285.01° (Y=-285.01 R=-0.03 Z=-50.0)"
+    },
+    {
+      "index": 10,
+      "key": "yaw_max",
+      "name": "测 5号 Yaw 正向极限 (跨过0°注意线束)",
+      "status": "✔ 已记录",
+      "recorded": "120.25° (Y=120.25 R=-0.02 Z=-50.0)"
+    },
+    {
+      "index": 11,
+      "key": "claw_min",
+      "name": "测夹爪 夹紧极限 (逐步减脉宽)",
+      "status": "✔ 已记录",
+      "recorded": "1465us (Y=120.25 R=-0.03 Z=-50.0)"
+    },
+    {
+      "index": 12,
+      "key": "claw_max",
+      "name": "测夹爪 大张极限 (逐步增脉宽)",
+      "status": "✔ 已记录",
+      "recorded": "2265us (Y=120.25 R=-0.02 Z=-50.0)"
+    }
+  ],
+  "extra_marked_points": []
+}

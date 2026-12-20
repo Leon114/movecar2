@@ -1,0 +1,74 @@
+-- [I] [Maix Comm Protocol] listening on uart port: /dev/serial0
+[SAMPLE_COMM_SNS_ParseIni]-2191: Parse /mnt/data/sensor_cfg.ini
+[parse_source_devnum]-1784: devNum =  1
+[parse_sensor_name]-1865: sensor =  GCORE_GC4653_MIPI_4M_30FPS_10BIT
+[parse_sensor_busid]-1894: bus_id =  4
+[parse_sensor_i2caddr]-1905: sns_i2c_addr =  29
+[parse_sensor_mipidev]-1916: mipi_dev =  0
+[parse_sensor_laneid]-1927: Lane_id =  4, 3, 2, -1, -1
+[parse_sensor_pnswap]-1938: pn_swap =  0, 0, 0, 0, 0
+[parse_sensor_mclken]-1960: mclk_en =  1
+[parse_sensor_mclk]-1971: mclk =  1
+[SAMPLE_COMM_SNS_ParseIni]-2191: Parse /mnt/data/sensor_cfg.ini
+[parse_source_devnum]-1784: devNum =  1
+[parse_sensor_name]-1865: sensor =  GCORE_GC4653_MIPI_4M_30FPS_10BIT
+[parse_sensor_busid]-1894: bus_id =  4
+[parse_sensor_i2caddr]-1905: sns_i2c_addr =  29
+[parse_sensor_mipidev]-1916: mipi_dev =  0
+[parse_sensor_laneid]-1927: Lane_id =  4, 3, 2, -1, -1
+[parse_sensor_pnswap]-1938: pn_swap =  0, 0, 0, 0, 0
+[parse_sensor_mclken]-1960: mclk_en =  1
+[parse_sensor_mclk]-1971: mclk =  1
+try release sys ok
+[_mmf_init]-1144: maix multi-media version:67a90e2-musl_riscv64
+relese PoolId: 0, PhysAddr: 0x89500000, BlkSize: 5652480, BlkCnt: 3 Free: 2
+try release poolid:0 phy:0x89500000
+try release poolid:0 phy:0x89a64000
+try release poolid:0 phy:0x89fc8000
+maix multi-media init ok
+try release vio ok
+try release venc ok
+ISP Vipipe(0) Allocate pa(0x8a992000) va(0x0x3fb80a3000) size(291424)
+stSnsrMode.u16Width 2560 stSnsrMode.u16Height 1440 25.000000 wdrMode 0 pstSnsObj 0x3fbcb51058
+[SAMPLE_COMM_VI_StartMIPI]-494: sensor 0 stDevAttr.devno 0
+awbInit ver 6.9@2021500
+0 R:1400 B:3100 CT:2850
+1 R:1500 B:2500 CT:3900
+2 R:2300 B:1600 CT:6500
+Golden 1024 1024 1024
+WB Quadratic:0
+isWdr:0
+ViPipe:0,===GC4653 1440P 30fps 10bit LINEAR Init OK!===
+********************************************************************************
+cvi_bin_isp message
+gerritId:      97347          commitId:      fc6ce647       
+md5:           d6db2297ddfd44e8252c1f3f888f47b2
+sensorNum      1              
+sensorName0    4653           
+
+PQBIN message
+gerritId:      
+              commitId:      fc6ce647       
+md5:           d6db2297ddfd44e8252c1f3f888f47b2
+sensorNum      1              
+sensorName0    4653           
+
+author:        lxowalle       desc:          gc4653 30fps   
+createTime:    2024-03-26 13:41:34version:                      
+tool Version:       v3.0.5.48           mode:      
+********************************************************************************
+[SAMPLE_COMM_ISP_Thread]-95: ISP Dev 0 running!
+0 R:1298 B:3773 CT:2688
+1 R:1629 B:2599 CT:3890
+2 R:2430 B:1675 CT:7300
+Golden 1629 1024 2599
+wdrLEOnly:1
+{"resolution": [640, 480], "phase": "capture", "frames": 60, "elapsed_s": 2.014, "pipeline_fps": 29.79, "algorithm_ms_mean": 0.03, "algorithm_ms_p95": 0.03, "last_result": null}
+{"resolution": [640, 480], "phase": "maix_lab_blobs", "frames": 30, "elapsed_s": 4.017, "pipeline_fps": 7.47, "algorithm_ms_mean": 123.0, "algorithm_ms_p95": 136.77, "last_result": 3}
+{"resolution": [640, 480], "phase": "opencv_hsv_blobs", "frames": 30, "elapsed_s": 20.74, "pipeline_fps": 1.45, "algorithm_ms_mean": 680.93, "algorithm_ms_p95": 693.49, "last_result": [[], [], [[133.76136779785156, 421.3011169433594], [618.4700317382812, 382.6768493652344], [631.5, 272.0], [8.0, 23.0], [587.5, 67.5]]]}
+{"resolution": [640, 480], "phase": "opencv_hough_circles", "frames": 10, "elapsed_s": 3.705, "pipeline_fps": 2.7, "algorithm_ms_mean": 360.77, "algorithm_ms_p95": 381.1, "last_result": 0}
+{"resolution": [640, 480], "phase": "opencv_qr", "frames": 3, "elapsed_s": 5.72, "pipeline_fps": 0.52, "algorithm_ms_mean": 1894.18, "algorithm_ms_p95": 1910.18, "last_result": ""}
+{"resolution": [640, 480], "phase": "maix_qr", "frames": 10, "elapsed_s": 3.001, "pipeline_fps": 3.33, "algorithm_ms_mean": 289.2, "algorithm_ms_p95": 295.88, "last_result": 0}
+maix multi-media driver released.
+ISP Vipipe(0) Free pa(0x8a992000) va(0x0x3fb80a3000)
+BENCHMARK_DONE

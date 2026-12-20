@@ -1,0 +1,401 @@
+[
+  {
+    "case": "30,3,80",
+    "exit_code": 0,
+    "output": "D:\\Document\\Project\\工训赛\\maixcam_pc\\results_latency_20261024\\screening\\00_fps30_buf3_q80",
+    "summary": {
+      "frames": 120,
+      "result_acks": 120,
+      "elapsed_s": 4.075959399997373,
+      "recorded_frames": 120,
+      "continuous": false,
+      "stopped_by_request": false,
+      "connection": {
+        "pc_local_address": [
+          "192.168.137.1",
+          3289
+        ],
+        "pc_peer_address": [
+          "192.168.137.61",
+          9100
+        ],
+        "device_server_address": [
+          "192.168.137.61",
+          9100
+        ],
+        "device_client_address": [
+          "192.168.137.1",
+          3289
+        ]
+      },
+      "camera_buffers": 3,
+      "camera_fps_requested": 30,
+      "jpeg_quality": 80,
+      "pipeline_fps": 29.440921320285316,
+      "resolution": [
+        320,
+        240
+      ],
+      "mode": "green",
+      "opencv_threads": 1,
+      "opencv": "5.0.0",
+      "source_sha256": "5aacbed3906bd8e5ef455ea9f940ce85425fa2a3872f0fd8fbec9dd7d5499976",
+      "mean_decode_ms": 0.5584958338658907,
+      "mean_algorithm_ms": 0.8218050000020108,
+      "mean_device_cycle_ms": 32.13201966669127,
+      "median_device_cycle_ms": 31.963480000285927,
+      "p95_device_cycle_ms": 39.50776600017888,
+      "max_device_cycle_ms": 49.61352000009356,
+      "steady_mean_device_cycle_ms": 32.27373781819965,
+      "steady_p95_device_cycle_ms": 40.26342600004681,
+      "green_detected_frames": 120,
+      "latency_note": "Device cycle is camera read + encode + transmit + PC processing + returned result; sensor exposure/queued-frame age not measured.",
+      "mean_capture_read_ms": 7.897233666661426,
+      "mean_jpeg_encode_ms": 14.890086666666017,
+      "mean_capture_encode_ms": 22.787320333327443,
+      "mean_jpeg_bytes": 10447.491666666667
+    }
+  },
+  {
+    "case": "30,1,80",
+    "exit_code": 0,
+    "output": "D:\\Document\\Project\\工训赛\\maixcam_pc\\results_latency_20261024\\screening\\01_fps30_buf1_q80",
+    "summary": {
+      "frames": 120,
+      "result_acks": 120,
+      "elapsed_s": 4.0854857000013,
+      "recorded_frames": 120,
+      "continuous": false,
+      "stopped_by_request": false,
+      "connection": {
+        "pc_local_address": [
+          "192.168.137.1",
+          3334
+        ],
+        "pc_peer_address": [
+          "192.168.137.61",
+          9100
+        ],
+        "device_server_address": [
+          "192.168.137.61",
+          9100
+        ],
+        "device_client_address": [
+          "192.168.137.1",
+          3334
+        ]
+      },
+      "camera_buffers": 1,
+      "camera_fps_requested": 30,
+      "jpeg_quality": 80,
+      "pipeline_fps": 29.37227267738615,
+      "resolution": [
+        320,
+        240
+      ],
+      "mode": "green",
+      "opencv_threads": 1,
+      "opencv": "5.0.0",
+      "source_sha256": "5aacbed3906bd8e5ef455ea9f940ce85425fa2a3872f0fd8fbec9dd7d5499976",
+      "mean_decode_ms": 0.5148116668351577,
+      "mean_algorithm_ms": 0.8003058334603944,
+      "mean_device_cycle_ms": 32.28009700001545,
+      "median_device_cycle_ms": 31.91852000009021,
+      "p95_device_cycle_ms": 43.760156000257666,
+      "max_device_cycle_ms": 48.18515999977535,
+      "steady_mean_device_cycle_ms": 32.404509454566075,
+      "steady_p95_device_cycle_ms": 43.93051600011404,
+      "green_detected_frames": 120,
+      "latency_note": "Device cycle is camera read + encode + transmit + PC processing + returned result; sensor exposure/queued-frame age not measured.",
+      "mean_capture_read_ms": 8.532109333346702,
+      "mean_jpeg_encode_ms": 14.614587999972173,
+      "mean_capture_encode_ms": 23.146697333318873,
+      "mean_jpeg_bytes": 10453.458333333334
+    }
+  },
+  {
+    "case": "60,1,80",
+    "exit_code": 0,
+    "output": "D:\\Document\\Project\\工训赛\\maixcam_pc\\results_latency_20261024\\screening\\02_fps60_buf1_q80",
+    "summary": {
+      "frames": 120,
+      "result_acks": 120,
+      "elapsed_s": 3.141733300006308,
+      "recorded_frames": 120,
+      "continuous": false,
+      "stopped_by_request": false,
+      "connection": {
+        "pc_local_address": [
+          "192.168.137.1",
+          3405
+        ],
+        "pc_peer_address": [
+          "192.168.137.61",
+          9100
+        ],
+        "device_server_address": [
+          "192.168.137.61",
+          9100
+        ],
+        "device_client_address": [
+          "192.168.137.1",
+          3405
+        ]
+      },
+      "camera_buffers": 1,
+      "camera_fps_requested": 60,
+      "jpeg_quality": 80,
+      "pipeline_fps": 38.19547636324161,
+      "resolution": [
+        320,
+        240
+      ],
+      "mode": "green",
+      "opencv_threads": 1,
+      "opencv": "5.0.0",
+      "source_sha256": "5aacbed3906bd8e5ef455ea9f940ce85425fa2a3872f0fd8fbec9dd7d5499976",
+      "mean_decode_ms": 0.5581383331445977,
+      "mean_algorithm_ms": 0.7602783333519861,
+      "mean_device_cycle_ms": 23.865706666655722,
+      "median_device_cycle_ms": 23.509599999897546,
+      "p95_device_cycle_ms": 27.906338000184398,
+      "max_device_cycle_ms": 46.179319999737345,
+      "steady_mean_device_cycle_ms": 23.90837927272597,
+      "steady_p95_device_cycle_ms": 27.011207999998984,
+      "green_detected_frames": 120,
+      "latency_note": "Device cycle is camera read + encode + transmit + PC processing + returned result; sensor exposure/queued-frame age not measured.",
+      "mean_capture_read_ms": 1.2703073333606578,
+      "mean_jpeg_encode_ms": 13.408274333301051,
+      "mean_capture_encode_ms": 14.678581666661708,
+      "mean_jpeg_bytes": 10844.016666666666
+    }
+  },
+  {
+    "case": "60,3,80",
+    "exit_code": 0,
+    "output": "D:\\Document\\Project\\工训赛\\maixcam_pc\\results_latency_20261024\\screening\\03_fps60_buf3_q80",
+    "summary": {
+      "frames": 120,
+      "result_acks": 120,
+      "elapsed_s": 3.200241799997457,
+      "recorded_frames": 120,
+      "continuous": false,
+      "stopped_by_request": false,
+      "connection": {
+        "pc_local_address": [
+          "192.168.137.1",
+          3453
+        ],
+        "pc_peer_address": [
+          "192.168.137.61",
+          9100
+        ],
+        "device_server_address": [
+          "192.168.137.61",
+          9100
+        ],
+        "device_client_address": [
+          "192.168.137.1",
+          3453
+        ]
+      },
+      "camera_buffers": 3,
+      "camera_fps_requested": 60,
+      "jpeg_quality": 80,
+      "pipeline_fps": 37.49716662037705,
+      "resolution": [
+        320,
+        240
+      ],
+      "mode": "green",
+      "opencv_threads": 1,
+      "opencv": "5.0.0",
+      "source_sha256": "5aacbed3906bd8e5ef455ea9f940ce85425fa2a3872f0fd8fbec9dd7d5499976",
+      "mean_decode_ms": 0.5432308331971095,
+      "mean_algorithm_ms": 0.8453416664148486,
+      "mean_device_cycle_ms": 24.532212666675452,
+      "median_device_cycle_ms": 23.478520000026037,
+      "p95_device_cycle_ms": 31.619454000042424,
+      "max_device_cycle_ms": 67.5987200002055,
+      "steady_mean_device_cycle_ms": 24.53945272728478,
+      "steady_p95_device_cycle_ms": 30.939177999948694,
+      "green_detected_frames": 120,
+      "latency_note": "Device cycle is camera read + encode + transmit + PC processing + returned result; sensor exposure/queued-frame age not measured.",
+      "mean_capture_read_ms": 1.4870533333464664,
+      "mean_jpeg_encode_ms": 13.139592999993965,
+      "mean_capture_encode_ms": 14.626646333340432,
+      "mean_jpeg_bytes": 10815.0
+    }
+  },
+  {
+    "case": "60,1,65",
+    "exit_code": 0,
+    "output": "D:\\Document\\Project\\工训赛\\maixcam_pc\\results_latency_20261024\\screening\\04_fps60_buf1_q65",
+    "summary": {
+      "frames": 120,
+      "result_acks": 120,
+      "elapsed_s": 3.0974384999935864,
+      "recorded_frames": 120,
+      "continuous": false,
+      "stopped_by_request": false,
+      "connection": {
+        "pc_local_address": [
+          "192.168.137.1",
+          3503
+        ],
+        "pc_peer_address": [
+          "192.168.137.61",
+          9100
+        ],
+        "device_server_address": [
+          "192.168.137.61",
+          9100
+        ],
+        "device_client_address": [
+          "192.168.137.1",
+          3503
+        ]
+      },
+      "camera_buffers": 1,
+      "camera_fps_requested": 60,
+      "jpeg_quality": 65,
+      "pipeline_fps": 38.74168930238598,
+      "resolution": [
+        320,
+        240
+      ],
+      "mode": "green",
+      "opencv_threads": 1,
+      "opencv": "5.0.0",
+      "source_sha256": "5aacbed3906bd8e5ef455ea9f940ce85425fa2a3872f0fd8fbec9dd7d5499976",
+      "mean_decode_ms": 0.5149683326332403,
+      "mean_algorithm_ms": 0.7949866664300013,
+      "mean_device_cycle_ms": 23.564772999956556,
+      "median_device_cycle_ms": 23.024500000019543,
+      "p95_device_cycle_ms": 28.072247999716637,
+      "max_device_cycle_ms": 45.247639999615785,
+      "steady_mean_device_cycle_ms": 23.625087272677607,
+      "steady_p95_device_cycle_ms": 28.048735999823293,
+      "green_detected_frames": 120,
+      "latency_note": "Device cycle is camera read + encode + transmit + PC processing + returned result; sensor exposure/queued-frame age not measured.",
+      "mean_capture_read_ms": 1.6319359999859746,
+      "mean_jpeg_encode_ms": 12.879571999993308,
+      "mean_capture_encode_ms": 14.511507999979282,
+      "mean_jpeg_bytes": 8115.65
+    }
+  },
+  {
+    "case": "30,3,80",
+    "exit_code": 0,
+    "output": "D:\\Document\\Project\\工训赛\\maixcam_pc\\results_latency_20261024\\screening\\05_fps30_buf3_q80",
+    "summary": {
+      "frames": 120,
+      "result_acks": 120,
+      "elapsed_s": 4.067774000002828,
+      "recorded_frames": 120,
+      "continuous": false,
+      "stopped_by_request": false,
+      "connection": {
+        "pc_local_address": [
+          "192.168.137.1",
+          3544
+        ],
+        "pc_peer_address": [
+          "192.168.137.61",
+          9100
+        ],
+        "device_server_address": [
+          "192.168.137.61",
+          9100
+        ],
+        "device_client_address": [
+          "192.168.137.1",
+          3544
+        ]
+      },
+      "camera_buffers": 3,
+      "camera_fps_requested": 30,
+      "jpeg_quality": 80,
+      "pipeline_fps": 29.500163971724234,
+      "resolution": [
+        320,
+        240
+      ],
+      "mode": "green",
+      "opencv_threads": 1,
+      "opencv": "5.0.0",
+      "source_sha256": "5aacbed3906bd8e5ef455ea9f940ce85425fa2a3872f0fd8fbec9dd7d5499976",
+      "mean_decode_ms": 0.5711666672747621,
+      "mean_algorithm_ms": 0.9284666661793987,
+      "mean_device_cycle_ms": 32.17880700001009,
+      "median_device_cycle_ms": 31.59554000035314,
+      "p95_device_cycle_ms": 41.40956800001731,
+      "max_device_cycle_ms": 47.667400000136695,
+      "steady_mean_device_cycle_ms": 32.297804363646385,
+      "steady_p95_device_cycle_ms": 42.606447999969525,
+      "green_detected_frames": 120,
+      "latency_note": "Device cycle is camera read + encode + transmit + PC processing + returned result; sensor exposure/queued-frame age not measured.",
+      "mean_capture_read_ms": 8.972316333343619,
+      "mean_jpeg_encode_ms": 13.714643666651227,
+      "mean_capture_encode_ms": 22.686959999994844,
+      "mean_jpeg_bytes": 10536.1
+    }
+  },
+  {
+    "case": "60,1,80",
+    "exit_code": 0,
+    "output": "D:\\Document\\Project\\工训赛\\maixcam_pc\\results_latency_20261024\\screening\\06_fps60_buf1_q80",
+    "summary": {
+      "frames": 120,
+      "result_acks": 120,
+      "elapsed_s": 3.1410550000000512,
+      "recorded_frames": 120,
+      "continuous": false,
+      "stopped_by_request": false,
+      "connection": {
+        "pc_local_address": [
+          "192.168.137.1",
+          3587
+        ],
+        "pc_peer_address": [
+          "192.168.137.61",
+          9100
+        ],
+        "device_server_address": [
+          "192.168.137.61",
+          9100
+        ],
+        "device_client_address": [
+          "192.168.137.1",
+          3587
+        ]
+      },
+      "camera_buffers": 1,
+      "camera_fps_requested": 60,
+      "jpeg_quality": 80,
+      "pipeline_fps": 38.20372454477812,
+      "resolution": [
+        320,
+        240
+      ],
+      "mode": "green",
+      "opencv_threads": 1,
+      "opencv": "5.0.0",
+      "source_sha256": "5aacbed3906bd8e5ef455ea9f940ce85425fa2a3872f0fd8fbec9dd7d5499976",
+      "mean_decode_ms": 0.4991008333793919,
+      "mean_algorithm_ms": 0.7858483330589175,
+      "mean_device_cycle_ms": 24.478724999967955,
+      "median_device_cycle_ms": 24.18760000000475,
+      "p95_device_cycle_ms": 32.584659999906755,
+      "max_device_cycle_ms": 41.04244000018298,
+      "steady_mean_device_cycle_ms": 24.51216799996804,
+      "steady_p95_device_cycle_ms": 33.68205999984183,
+      "green_detected_frames": 120,
+      "latency_note": "Device cycle is camera read + encode + transmit + PC processing + returned result; sensor exposure/queued-frame age not measured.",
+      "mean_capture_read_ms": 1.3499366666565038,
+      "mean_jpeg_encode_ms": 13.235810999981368,
+      "mean_capture_encode_ms": 14.585747666637872,
+      "mean_jpeg_bytes": 10846.366666666667
+    }
+  }
+]

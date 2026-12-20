@@ -1,0 +1,120 @@
+# 中国矿业大学智能搬运校赛规则，第 1–3 页。除角度（度）、时间（秒）和质量（千克）外，长度均为米。
+# 场地地板正中心 (0,0,0)。正俯视 +X 向右、+Y 向上；+Z 垂直向上。
+arena:
+  size: [2.40, 2.40]
+  floor_thickness: 0.010
+  fence_height: 0.050
+  fence_thickness: 0.020         # 向场地外加厚
+  fence_notch_clearance: 0.004   # 按圆盘在北围栏厚度内的最大弦长计算，单边留缝
+  fence_rgba: [0.53, 0.41, 0.28, 1]
+  floor_friction: [0.85, 0.007, 0.0002]
+  tower_mount: [0.0, 0.0, 0.0]   # 预留参考位，可按后续塔吊模型修改
+
+placement:
+  mode: midpoint                 # midpoint 取范围中值；random 在范围内抽样
+  seed: 2026                     # 固定种子可复现随机布局和转盘角度误差
+
+layout:
+  cross_lane_width: 0.40
+  outer_lane_width: 0.55
+  forbidden_size: [0.45, 0.45]
+  forbidden_centers: [[0.425, 0.425], [-0.425, 0.425], [-0.425, -0.425], [0.425, -0.425]]
+
+active_start_zone: 1
+start_zones:
+  size: [0.30, 0.30]
+  centers:
+    1: [1.05, 1.05]
+    2: [1.05, -1.05]
+
+task_board:
+  x: 1.20
+  y_range: [-0.10, 0.10]         # 两端设同一个值可固定任意允许的偏移
+  size: [0.23, 0.155]            # 牌面宽、高，规则未标注牌面尺寸，按实物可调
+  bottom_z: 0.055                # 牌面下缘，略高于东围栏
+  thickness: 0.010
+  code: "132+231+213+132"        # 两批分别为颜色顺序和粗加工目标，第一批目标同时用于暂存
+
+temporary_storage:
+  center: [-1.125, 0.0]
+  size: [0.15, 0.58]
+  target_centers:
+    1: [-1.125, -0.15]
+    2: [-1.125,  0.00]
+    3: [-1.125,  0.15]
+rough_processing:
+  center: [0.0, -1.125]
+  size: [0.58, 0.15]
+  target_centers:
+    1: [ 0.15, -1.125]
+    2: [ 0.00, -1.125]
+    3: [-0.15, -1.125]
+scoring:
+  ring_outer_diameters: [0.053, 0.058, 0.065, 0.075, 0.085, 0.095]
+  ring_scores: [15, 10, 7, 5, 3, 1]
+  fallen_angle_deg: 45.0         # PDF 未规定定量角度，设为可调仿真假设
+
+material_area:
+  diameter: 0.30
+  height: 0.09                  # 允许 0.08–0.10
+  intrusion: 0.08               # 允许 0.075–0.085；Y = 1.20 + 半径 - 伸入量，默认 1.27
+  x_range: [-0.10, 0.10]         # 两端设同一个值可固定任意允许的偏移
+  station_radius: 0.10
+  first_station_deg: -90        # 从 +X 起算，默认一工位朝场内，另外两个工位相隔 120°
+  disc_thickness: 0.028
+  disc_mass: 0.60
+  base_radius: 0.109
+  base_clearance: 0.003
+  period: 8.0                   # 巡航转速换算的圈时，允许 6–10；启停和停顿另计
+  dwell: 4.0
+  direction: ccw                # 从上俯视，ccw 逆时针，cw 顺时针
+  stop_error_deg: 3.0           # 各站绝对停位均独立抽取 ±上限；填 0 可做精确基准测试
+  ramp_time: 0.40               # 平滑加速及减速各用时
+  position_gain: 8.0
+  velocity_gain: 0.32
+  joint_damping: 0.001
+  friction: [1.10, 0.012, 0.0002]
+
+workpieces:
+  colors:                       # 红 1、蓝 2、绿 3
+    1: [217, 32, 47]
+    2: [29, 74, 218]
+    3: [16, 155, 66]
+  mass: 0.060                   # 允许 0.040–0.100
+  rim_radius: 0.025
+  sphere_radius: 0.025
+  sphere_center_z: 0.035
+  neck_radius: 0.015
+  section_z: [0.0, 0.005, 0.015, 0.055, 0.065, 0.070]
+  mesh_slices: 96
+  sphere_segments: 48
+  spawn_clearance: 0.0003
+  friction: [0.90, 0.010, 0.0002]
+  reserve_center: [0.0, 1.67]
+  reserve_spacing: 0.090
+  reserve_size: [0.30, 0.105, 0.020]
+
+physics:
+  timestep: 0.002
+  gravity: [0, 0, -9.81]
+  iterations: 80
+  condim: 4
+  solref: [0.008, 1.0]
+  solimp: [0.96, 0.995, 0.0005, 0.5, 2.0]
+
+texture:
+  pixels_per_meter: 1000
+  background_rgb: [242, 241, 238]
+  lane_rgb: [177, 180, 181]
+  forbidden_rgb: [251, 247, 197]
+  start_rgb: [28, 71, 214]
+  target_board_rgb: [255, 255, 255]
+  ring_rgb: [13, 14, 16]
+  ring_line_width: 0.00115      # 每条描边铺在对应外径内侧
+  target_number_height: 0.027
+  qr_pixels_per_module: 13
+
+render:
+  top_size: [2200, 2200]
+  close_size: [1200, 900]
+  top_margin: 0.09

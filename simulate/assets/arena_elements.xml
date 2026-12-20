@@ -1,0 +1,114 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujocoinclude>
+  <asset>
+    <texture name="arena_floor_texture" type="2d" file="textures/arena_floor.png" />
+    <material name="arena_floor_material" texture="arena_floor_texture" texuniform="false" texrepeat="1 1" emission="0.22" specular="0" shininess="0" />
+    <texture name="arena_board_texture" type="2d" file="textures/task_board.png" />
+    <material name="arena_board_material" texture="arena_board_texture" texuniform="false" texrepeat="1 1" emission="0.22" specular="0" shininess="0" />
+    <mesh name="arena_workpiece_visual" file="meshes/workpiece_visual.stl" smoothnormal="true" inertia="exact" />
+    <mesh name="arena_workpiece_frustum_bot" file="meshes/workpiece_frustum_bot.stl" />
+    <mesh name="arena_workpiece_frustum_top" file="meshes/workpiece_frustum_top.stl" />
+  </asset>
+  <default>
+    <default class="arena_contact">
+      <geom condim="4" solref="0.008 1" solimp="0.96 0.995 0.0005 0.5 2" />
+    </default>
+  </default>
+  <worldbody>
+    <light name="arena_key" type="directional" pos="-1 -2 4" dir="0.35 0.25 -1" diffuse="0.52 0.52 0.52" ambient="0.25 0.25 0.25" castshadow="false" />
+    <light name="arena_fill" type="directional" pos="2 1 3" dir="-0.6 -0.48 -0.55" diffuse="0.23 0.23 0.23" ambient="0.12 0.12 0.12" castshadow="false" />
+    <geom type="box" name="arena_floor" pos="0 0 -0.005" size="1.2 1.2 0.005" material="arena_floor_material" friction="0.85 0.007 0.0002" class="arena_contact" />
+    <geom type="box" name="arena_fence_south" pos="0 -1.21 0.025" size="1.22 0.01 0.025" rgba="0.53 0.41 0.28 1" class="arena_contact" />
+    <geom type="box" name="arena_fence_east" pos="1.21 0 0.025" size="0.01 1.2 0.025" rgba="0.53 0.41 0.28 1" class="arena_contact" />
+    <geom type="box" name="arena_fence_west" pos="-1.21 0 0.025" size="0.01 1.2 0.025" rgba="0.53 0.41 0.28 1" class="arena_contact" />
+    <geom type="box" name="arena_fence_north_west" pos="-0.682710678119 1.21 0.025" size="0.537289321881 0.01 0.025" rgba="0.53 0.41 0.28 1" class="arena_contact" />
+    <geom type="box" name="arena_fence_north_east" pos="0.682710678119 1.21 0.025" size="0.537289321881 0.01 0.025" rgba="0.53 0.41 0.28 1" class="arena_contact" />
+    <geom type="box" name="arena_task_board" pos="1.2 0 0.1325" size="0.115 0.0775 0.005" xyaxes="0 -1 0 0 0 1" material="arena_board_material" />
+    <geom type="box" name="arena_task_board_mount" pos="1.229 0 0.0275" size="0.009 0.0575 0.0275" rgba="0.24 0.28 0.33 1" />
+    <geom type="box" name="arena_task_board_brace" pos="1.2145 0 0.057" size="0.0145 0.0575 0.004" rgba="0.24 0.28 0.33 1" />
+    <geom name="arena_turntable_base" type="cylinder" rgba="0.20 0.23 0.26 1" pos="0 1.27 0.0295" size="0.109 0.0295" class="arena_contact" />
+    <body name="arena_turntable" pos="0 1.27 0.076">
+      <joint name="arena_turntable_hinge" type="hinge" axis="0 0 1" damping="0.001" limited="false" />
+      <geom name="arena_turntable_disc" type="cylinder" rgba="0.48 0.53 0.58 1" size="0.15 0.014" mass="0.6" friction="1.1 0.012 0.0002" class="arena_contact" />
+      <site name="arena_turntable_center" pos="0 0 0.014" rgba="0 0 0 0" size="0.002" />
+      <site name="arena_station_1" pos="6.12323399574e-18 -0.1 0.014" rgba="0 0 0 0" size="0.002" />
+      <site name="arena_station_2" pos="0.0866025403784 0.05 0.014" rgba="0 0 0 0" size="0.002" />
+      <site name="arena_station_3" pos="-0.0866025403784 0.05 0.014" rgba="0 0 0 0" size="0.002" />
+    </body>
+    <geom type="box" name="arena_reserve_rack" pos="0 1.67 0.01" size="0.15 0.0525 0.01" rgba="0.29 0.33 0.38 1" class="arena_contact" />
+    <body name="arena_piece_1_1" pos="6.12323399574e-18 1.17 0.0903">
+      <freejoint name="arena_piece_1_1_joint" align="false" />
+      <geom name="arena_piece_1_1_visual" type="mesh" mesh="arena_workpiece_visual" rgba="0.850980392157 0.125490196078 0.18431372549 1" contype="0" conaffinity="0" mass="0.06" />
+      <geom name="arena_piece_1_1_bottom" type="cylinder" size="0.025 0.0025" pos="0 0 0.0025" class="arena_contact" group="3" mass="0" friction="0.9 0.01 0.0002" rgba="0 0 0 0" />
+      <geom name="arena_piece_1_1_top" type="cylinder" size="0.025 0.0025" pos="0 0 0.0675" class="arena_contact" group="3" mass="0" friction="0.9 0.01 0.0002" rgba="0 0 0 0" />
+      <geom name="arena_piece_1_1_frustum_bot" type="mesh" mesh="arena_workpiece_frustum_bot" class="arena_contact" group="3" mass="0" friction="0.9 0.01 0.0002" rgba="0 0 0 0" />
+      <geom name="arena_piece_1_1_frustum_top" type="mesh" mesh="arena_workpiece_frustum_top" class="arena_contact" group="3" mass="0" friction="0.9 0.01 0.0002" rgba="0 0 0 0" />
+      <geom name="arena_piece_1_1_sphere" type="sphere" size="0.025" pos="0 0 0.035" class="arena_contact" group="3" mass="0" friction="0.9 0.01 0.0002" rgba="0 0 0 0" />
+    </body>
+    <body name="arena_piece_1_3" pos="0.0866025403784 1.32 0.0903">
+      <freejoint name="arena_piece_1_3_joint" align="false" />
+      <geom name="arena_piece_1_3_visual" type="mesh" mesh="arena_workpiece_visual" rgba="0.0627450980392 0.607843137255 0.258823529412 1" contype="0" conaffinity="0" mass="0.06" />
+      <geom name="arena_piece_1_3_bottom" type="cylinder" size="0.025 0.0025" pos="0 0 0.0025" class="arena_contact" group="3" mass="0" friction="0.9 0.01 0.0002" rgba="0 0 0 0" />
+      <geom name="arena_piece_1_3_top" type="cylinder" size="0.025 0.0025" pos="0 0 0.0675" class="arena_contact" group="3" mass="0" friction="0.9 0.01 0.0002" rgba="0 0 0 0" />
+      <geom name="arena_piece_1_3_frustum_bot" type="mesh" mesh="arena_workpiece_frustum_bot" class="arena_contact" group="3" mass="0" friction="0.9 0.01 0.0002" rgba="0 0 0 0" />
+      <geom name="arena_piece_1_3_frustum_top" type="mesh" mesh="arena_workpiece_frustum_top" class="arena_contact" group="3" mass="0" friction="0.9 0.01 0.0002" rgba="0 0 0 0" />
+      <geom name="arena_piece_1_3_sphere" type="sphere" size="0.025" pos="0 0 0.035" class="arena_contact" group="3" mass="0" friction="0.9 0.01 0.0002" rgba="0 0 0 0" />
+    </body>
+    <body name="arena_piece_1_2" pos="-0.0866025403784 1.32 0.0903">
+      <freejoint name="arena_piece_1_2_joint" align="false" />
+      <geom name="arena_piece_1_2_visual" type="mesh" mesh="arena_workpiece_visual" rgba="0.113725490196 0.290196078431 0.854901960784 1" contype="0" conaffinity="0" mass="0.06" />
+      <geom name="arena_piece_1_2_bottom" type="cylinder" size="0.025 0.0025" pos="0 0 0.0025" class="arena_contact" group="3" mass="0" friction="0.9 0.01 0.0002" rgba="0 0 0 0" />
+      <geom name="arena_piece_1_2_top" type="cylinder" size="0.025 0.0025" pos="0 0 0.0675" class="arena_contact" group="3" mass="0" friction="0.9 0.01 0.0002" rgba="0 0 0 0" />
+      <geom name="arena_piece_1_2_frustum_bot" type="mesh" mesh="arena_workpiece_frustum_bot" class="arena_contact" group="3" mass="0" friction="0.9 0.01 0.0002" rgba="0 0 0 0" />
+      <geom name="arena_piece_1_2_frustum_top" type="mesh" mesh="arena_workpiece_frustum_top" class="arena_contact" group="3" mass="0" friction="0.9 0.01 0.0002" rgba="0 0 0 0" />
+      <geom name="arena_piece_1_2_sphere" type="sphere" size="0.025" pos="0 0 0.035" class="arena_contact" group="3" mass="0" friction="0.9 0.01 0.0002" rgba="0 0 0 0" />
+    </body>
+    <body name="arena_piece_2_2" pos="-0.09 1.67 0.0203">
+      <freejoint name="arena_piece_2_2_joint" align="false" />
+      <geom name="arena_piece_2_2_visual" type="mesh" mesh="arena_workpiece_visual" rgba="0.113725490196 0.290196078431 0.854901960784 1" contype="0" conaffinity="0" mass="0.06" />
+      <geom name="arena_piece_2_2_bottom" type="cylinder" size="0.025 0.0025" pos="0 0 0.0025" class="arena_contact" group="3" mass="0" friction="0.9 0.01 0.0002" rgba="0 0 0 0" />
+      <geom name="arena_piece_2_2_top" type="cylinder" size="0.025 0.0025" pos="0 0 0.0675" class="arena_contact" group="3" mass="0" friction="0.9 0.01 0.0002" rgba="0 0 0 0" />
+      <geom name="arena_piece_2_2_frustum_bot" type="mesh" mesh="arena_workpiece_frustum_bot" class="arena_contact" group="3" mass="0" friction="0.9 0.01 0.0002" rgba="0 0 0 0" />
+      <geom name="arena_piece_2_2_frustum_top" type="mesh" mesh="arena_workpiece_frustum_top" class="arena_contact" group="3" mass="0" friction="0.9 0.01 0.0002" rgba="0 0 0 0" />
+      <geom name="arena_piece_2_2_sphere" type="sphere" size="0.025" pos="0 0 0.035" class="arena_contact" group="3" mass="0" friction="0.9 0.01 0.0002" rgba="0 0 0 0" />
+    </body>
+    <body name="arena_piece_2_1" pos="0 1.67 0.0203">
+      <freejoint name="arena_piece_2_1_joint" align="false" />
+      <geom name="arena_piece_2_1_visual" type="mesh" mesh="arena_workpiece_visual" rgba="0.850980392157 0.125490196078 0.18431372549 1" contype="0" conaffinity="0" mass="0.06" />
+      <geom name="arena_piece_2_1_bottom" type="cylinder" size="0.025 0.0025" pos="0 0 0.0025" class="arena_contact" group="3" mass="0" friction="0.9 0.01 0.0002" rgba="0 0 0 0" />
+      <geom name="arena_piece_2_1_top" type="cylinder" size="0.025 0.0025" pos="0 0 0.0675" class="arena_contact" group="3" mass="0" friction="0.9 0.01 0.0002" rgba="0 0 0 0" />
+      <geom name="arena_piece_2_1_frustum_bot" type="mesh" mesh="arena_workpiece_frustum_bot" class="arena_contact" group="3" mass="0" friction="0.9 0.01 0.0002" rgba="0 0 0 0" />
+      <geom name="arena_piece_2_1_frustum_top" type="mesh" mesh="arena_workpiece_frustum_top" class="arena_contact" group="3" mass="0" friction="0.9 0.01 0.0002" rgba="0 0 0 0" />
+      <geom name="arena_piece_2_1_sphere" type="sphere" size="0.025" pos="0 0 0.035" class="arena_contact" group="3" mass="0" friction="0.9 0.01 0.0002" rgba="0 0 0 0" />
+    </body>
+    <body name="arena_piece_2_3" pos="0.09 1.67 0.0203">
+      <freejoint name="arena_piece_2_3_joint" align="false" />
+      <geom name="arena_piece_2_3_visual" type="mesh" mesh="arena_workpiece_visual" rgba="0.0627450980392 0.607843137255 0.258823529412 1" contype="0" conaffinity="0" mass="0.06" />
+      <geom name="arena_piece_2_3_bottom" type="cylinder" size="0.025 0.0025" pos="0 0 0.0025" class="arena_contact" group="3" mass="0" friction="0.9 0.01 0.0002" rgba="0 0 0 0" />
+      <geom name="arena_piece_2_3_top" type="cylinder" size="0.025 0.0025" pos="0 0 0.0675" class="arena_contact" group="3" mass="0" friction="0.9 0.01 0.0002" rgba="0 0 0 0" />
+      <geom name="arena_piece_2_3_frustum_bot" type="mesh" mesh="arena_workpiece_frustum_bot" class="arena_contact" group="3" mass="0" friction="0.9 0.01 0.0002" rgba="0 0 0 0" />
+      <geom name="arena_piece_2_3_frustum_top" type="mesh" mesh="arena_workpiece_frustum_top" class="arena_contact" group="3" mass="0" friction="0.9 0.01 0.0002" rgba="0 0 0 0" />
+      <geom name="arena_piece_2_3_sphere" type="sphere" size="0.025" pos="0 0 0.035" class="arena_contact" group="3" mass="0" friction="0.9 0.01 0.0002" rgba="0 0 0 0" />
+    </body>
+    <site name="arena_origin" pos="0 0 0" rgba="0 0 0 0" size="0.002" />
+    <site name="arena_tower_mount" pos="0 0 0" rgba="0 0 0 0" size="0.002" />
+    <site name="arena_start_1" pos="1.05 1.05 0" rgba="0 0 0 0" size="0.002" />
+    <site name="arena_start_2" pos="1.05 -1.05 0" rgba="0 0 0 0" size="0.002" />
+    <site name="arena_robot_spawn" pos="1.05 1.05 0" rgba="0 0 0 0" size="0.002" />
+    <site name="arena_rough_1" pos="0.15 -1.125 0" rgba="0 0 0 0" size="0.002" />
+    <site name="arena_rough_2" pos="0 -1.125 0" rgba="0 0 0 0" size="0.002" />
+    <site name="arena_rough_3" pos="-0.15 -1.125 0" rgba="0 0 0 0" size="0.002" />
+    <site name="arena_temp_1" pos="-1.125 -0.15 0" rgba="0 0 0 0" size="0.002" />
+    <site name="arena_temp_2" pos="-1.125 0 0" rgba="0 0 0 0" size="0.002" />
+    <site name="arena_temp_3" pos="-1.125 0.15 0" rgba="0 0 0 0" size="0.002" />
+    <camera name="cam_top" projection="orthographic" fovy="2.82" pos="0 0.1 3.4" xyaxes="1 0 0 0 1 0" />
+    <camera name="cam_iso" pos="-2.65 -2.87 3.23" xyaxes="0.738209882893 -0.674571099885 0 0.437706700293 0.478999785226 0.760902129233" fovy="45" />
+    <camera name="cam_turntable" pos="0.24 0.835 0.375" xyaxes="0.873197702015 0.487366159264 -0 -0.217090500448 0.388953813303 0.895313713584" fovy="46" />
+    <camera name="cam_rough" pos="0.1 -0.655 0.34" xyaxes="-0.978105928985 0.208107644465 0 -0.107530274522 -0.505392290251 0.856163461622" fovy="50" />
+    <camera name="cam_temp" pos="-0.665 -0.13 0.37" xyaxes="0.271957005226 0.962309403107 -0 -0.523603047476 0.147974774287 0.839013298374" fovy="50" />
+    <camera name="cam_workpiece" pos="0.09 0.98 0.225" xyaxes="0.903737838894 0.428086344739 -0 -0.183878829905 0.38818864091 0.903049364643" fovy="31" mode="targetbodycom" target="arena_piece_1_1" />
+  </worldbody>
+  <actuator>
+    <position name="arena_turntable_drive" joint="arena_turntable_hinge" kp="8.0" kv="0.32" />
+  </actuator>
+</mujocoinclude>

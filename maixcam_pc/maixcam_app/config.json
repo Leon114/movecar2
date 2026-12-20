@@ -1,0 +1,9 @@
+{
+  "bind": "0.0.0.0",
+  "port": 9100,
+  "log_frames": false,
+  "uart_device": null,
+  "uart_baud": 115200,
+  "uart_color": "green",
+  "uart_echo_test": false
+}

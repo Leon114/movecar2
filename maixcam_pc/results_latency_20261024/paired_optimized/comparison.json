@@ -1,0 +1,62 @@
+[
+  {
+    "case": "60,1,80",
+    "exit_code": 0,
+    "output": "D:\\Document\\Project\\工训赛\\maixcam_pc\\results_latency_20261024\\paired_optimized\\00_fps60_buf1_q80",
+    "summary": {
+      "frames": 600,
+      "result_acks": 600,
+      "elapsed_s": 16.911282500004745,
+      "recorded_frames": 600,
+      "continuous": false,
+      "stopped_by_request": false,
+      "connection": {
+        "pc_local_address": [
+          "192.168.137.1",
+          4013
+        ],
+        "pc_peer_address": [
+          "192.168.137.61",
+          9100
+        ],
+        "device_server_address": [
+          "192.168.137.61",
+          9100
+        ],
+        "device_client_address": [
+          "192.168.137.1",
+          4013
+        ]
+      },
+      "camera_buffers": 1,
+      "camera_fps_requested": 60,
+      "capture_format": "yuv",
+      "coalesce_frames": true,
+      "wire_format": "jpeg",
+      "jpeg_quality": 80,
+      "pipeline_fps": 35.479272491594394,
+      "resolution": [
+        320,
+        240
+      ],
+      "mode": "green",
+      "opencv_threads": 1,
+      "opencv": "5.0.0",
+      "source_sha256": "5aacbed3906bd8e5ef455ea9f940ce85425fa2a3872f0fd8fbec9dd7d5499976",
+      "mean_decode_ms": 0.39796383352950215,
+      "mean_algorithm_ms": 0.5952833336050389,
+      "mean_device_cycle_ms": 25.52305126666643,
+      "median_device_cycle_ms": 25.094520000038756,
+      "p95_device_cycle_ms": 32.86765799999216,
+      "max_device_cycle_ms": 39.404719999993176,
+      "steady_mean_device_cycle_ms": 25.524934983050347,
+      "steady_p95_device_cycle_ms": 32.84867000003828,
+      "green_detected_frames": 600,
+      "latency_note": "Device cycle is camera read + encode + transmit + PC processing + returned result; sensor exposure/queued-frame age not measured.",
+      "mean_capture_read_ms": 1.0910815999991048,
+      "mean_jpeg_encode_ms": 11.968675666667158,
+      "mean_capture_encode_ms": 13.059757266666262,
+      "mean_jpeg_bytes": 11274.228333333333
+    }
+  }
+]

@@ -1,0 +1,128 @@
+{
+  "phases": [
+    {
+      "phase": 0,
+      "enabled": false,
+      "begin": 61,
+      "end": 300,
+      "samples": 227,
+      "mean_ms": 27.499715418506106,
+      "median_ms": 28.06371999986368,
+      "p95_ms": 33.789359999900626
+    },
+    {
+      "phase": 1,
+      "enabled": true,
+      "begin": 301,
+      "end": 540,
+      "samples": 227,
+      "mean_ms": 27.838860264305787,
+      "median_ms": 28.864000000112355,
+      "p95_ms": 32.72407999997995
+    },
+    {
+      "phase": 2,
+      "enabled": false,
+      "begin": 541,
+      "end": 780,
+      "samples": 227,
+      "mean_ms": 28.515622731284097,
+      "median_ms": 29.074080000100366,
+      "p95_ms": 33.88960000006591
+    },
+    {
+      "phase": 3,
+      "enabled": true,
+      "begin": 781,
+      "end": 1020,
+      "samples": 227,
+      "mean_ms": 27.18923436122076,
+      "median_ms": 27.918600000020888,
+      "p95_ms": 33.651160000090385
+    },
+    {
+      "phase": 4,
+      "enabled": false,
+      "begin": 1021,
+      "end": 1260,
+      "samples": 227,
+      "mean_ms": 26.161488281940915,
+      "median_ms": 25.983360000054745,
+      "p95_ms": 32.526640000014595
+    },
+    {
+      "phase": 5,
+      "enabled": true,
+      "begin": 1261,
+      "end": 1500,
+      "samples": 227,
+      "mean_ms": 26.82766889867832,
+      "median_ms": 27.492000000165717,
+      "p95_ms": 32.911239999975805
+    }
+  ],
+  "summary": {
+    "frames": 1502,
+    "result_acks": 1502,
+    "elapsed_s": 44.86390910000773,
+    "recorded_frames": 1502,
+    "continuous": true,
+    "stopped_by_request": true,
+    "connection": {
+      "pc_local_address": [
+        "192.168.137.1",
+        3002
+      ],
+      "pc_peer_address": [
+        "192.168.137.61",
+        9100
+      ],
+      "device_server_address": [
+        "192.168.137.61",
+        9100
+      ],
+      "device_client_address": [
+        "192.168.137.1",
+        3002
+      ]
+    },
+    "camera_buffers": 1,
+    "camera_fps_requested": 60,
+    "capture_format": "yuv",
+    "coalesce_frames": true,
+    "wire_format": "jpeg",
+    "jpeg_quality": 80,
+    "pipeline_fps": 33.479026463160814,
+    "resolution": [
+      320,
+      240
+    ],
+    "mode": "green",
+    "opencv_threads": 1,
+    "opencv": "5.0.0",
+    "source_sha256": "5aacbed3906bd8e5ef455ea9f940ce85425fa2a3872f0fd8fbec9dd7d5499976",
+    "mean_decode_ms": 0.3665000665487229,
+    "mean_algorithm_ms": 0.5502773633058717,
+    "mean_device_cycle_ms": 27.280827749664258,
+    "median_device_cycle_ms": 27.84611999993558,
+    "p95_device_cycle_ms": 33.45480999992105,
+    "max_device_cycle_ms": 41.73568000010164,
+    "steady_mean_device_cycle_ms": 27.32064276139133,
+    "steady_p95_device_cycle_ms": 33.45833599997832,
+    "green_detected_frames": 1502,
+    "preview_frames": 400,
+    "mean_preview_publish_ms": 0.10940299987851176,
+    "latency_note": "Device cycle is camera read + encode + transmit + PC processing + returned result; sensor exposure/queued-frame age not measured.",
+    "mean_capture_read_ms": 1.051322743008334,
+    "mean_jpeg_encode_ms": 12.05062788282334,
+    "mean_capture_encode_ms": 13.101950625831677,
+    "mean_jpeg_bytes": 11064.271637816246
+  },
+  "session_output": "D:\\Document\\Project\\工训赛\\maixcam_pc\\results_preview_20261024\\sessions\\20261024_105714_564f9e",
+  "preview_paints": 395,
+  "mean_tk_paint_ms": 5.882889114001978,
+  "p95_tk_paint_ms": 7.365500001469627,
+  "mean_pc_receive_to_tk_update_ms": 30.838343797468355,
+  "p95_pc_receive_to_tk_update_ms": 46.1923,
+  "note": "Display age is PC receive to completed Tk event processing; excludes optical age and monitor scanout."
+}

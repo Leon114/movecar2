@@ -1,0 +1,171 @@
+Microsoft PnP Utility
+
+Instance ID:                USB\VID_5986&PID_118A&MI_02\6&14ec10aa&1&0002
+Device Description:         Camera DFU Device
+Class Name:                 USBDevice
+Class GUID:                 {88bae032-5a81-49f0-bc3d-a4ff138216d6}
+Manufacturer Name:          WinUsb Device
+Status:                     Started
+Driver Name:                oem258.inf
+
+Instance ID:                USB\VID_046D&PID_C53F&MI_00\6&261051bb&2&0000
+Device Description:         USB Input Device
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                input.inf
+
+Instance ID:                USB\VID_4C4A&PID_4155&MI_00\6&2bb48a74&0&0000
+Device Description:         USBAudio1.0
+Class Name:                 MEDIA
+Class GUID:                 {4d36e96c-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Generic USB Audio)
+Status:                     Started
+Driver Name:                wdma_usb.inf
+
+Instance ID:                USB\VID_046D&PID_C53F&LAMPARRAY\6&261051bb&2&4_Slot00
+Device Description:         LIGHTSPEED Receiver
+Class Name:                 Unknown
+Class GUID:                 Unknown
+Manufacturer Name:          Unknown
+Status:                     Started
+
+Instance ID:                USB\VID_046D&PID_C53F&LAMPARRAY\6&261051bb&2&4_Slot01
+Device Description:         LIGHTSPEED Receiver
+Class Name:                 Unknown
+Class GUID:                 Unknown
+Manufacturer Name:          Unknown
+Status:                     Started
+
+Instance ID:                USB\VID_046D&PID_C53F&LAMPARRAY\6&261051bb&2&4_Slot02
+Device Description:         LIGHTSPEED Receiver
+Class Name:                 Unknown
+Class GUID:                 Unknown
+Manufacturer Name:          Unknown
+Status:                     Started
+
+Instance ID:                USB\VID_046D&PID_C53F&LAMPARRAY\6&261051bb&2&4_Slot03
+Device Description:         LIGHTSPEED Receiver
+Class Name:                 Unknown
+Class GUID:                 Unknown
+Manufacturer Name:          Unknown
+Status:                     Started
+
+Instance ID:                USB\VID_046D&PID_C53F&LAMPARRAY\6&261051bb&2&4_Slot04
+Device Description:         LIGHTSPEED Receiver
+Class Name:                 Unknown
+Class GUID:                 Unknown
+Manufacturer Name:          Unknown
+Status:                     Started
+
+Instance ID:                USB\VID_046D&PID_C53F&LAMPARRAY\6&261051bb&2&4_Slot05
+Device Description:         LIGHTSPEED Receiver
+Class Name:                 Unknown
+Class GUID:                 Unknown
+Manufacturer Name:          Unknown
+Status:                     Started
+
+Instance ID:                USB\VID_046D&PID_C53F&LAMPARRAY\6&261051bb&2&4_Slot06
+Device Description:         LIGHTSPEED Receiver
+Class Name:                 Unknown
+Class GUID:                 Unknown
+Manufacturer Name:          Unknown
+Status:                     Started
+
+Instance ID:                USB\VID_046D&PID_C53F\5&26b53364&0&4
+Device Description:         LIGHTSPEED Receiver
+Class Name:                 USB
+Class GUID:                 {36fc9e60-c465-11cf-8056-444553540000}
+Manufacturer Name:          Logitech
+Status:                     Started
+Driver Name:                oem262.inf
+
+Instance ID:                USB\ROOT_HUB30\4&2f19a89b&0&0
+Device Description:         USB Root Hub (USB 3.0)
+Class Name:                 USB
+Class GUID:                 {36fc9e60-c465-11cf-8056-444553540000}
+Manufacturer Name:          (Standard USB HUBs)
+Status:                     Started
+Driver Name:                usbhub3.inf
+
+Instance ID:                USB\VID_046D&PID_C53F&MI_01\6&261051bb&2&0001
+Device Description:         USB Input Device
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                input.inf
+
+Instance ID:                USB\VID_048D&PID_C992\5&26b53364&0&12
+Device Description:         USB Input Device
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                input.inf
+
+Instance ID:                USB\VID_3554&PID_FC00&MI_01\6&306b9c4&0&0001
+Device Description:         USB Input Device
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                input.inf
+
+Instance ID:                USB\VID_3554&PID_FC00&MI_00\6&306b9c4&0&0000
+Device Description:         USB Input Device
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                input.inf
+
+Instance ID:                USB\VID_046D&PID_C53F&MI_02\6&261051bb&2&0002
+Device Description:         USB Input Device
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                input.inf
+
+Instance ID:                USB\VID_5986&PID_118A&MI_00\6&14ec10aa&1&0000
+Device Description:         Integrated Camera
+Class Name:                 Camera
+Class GUID:                 {ca3e7ab9-b4c3-4ae6-8251-579ef933890f}
+Manufacturer Name:          Realtek
+Status:                     Started
+Driver Name:                oem273.inf
+
+Instance ID:                USB\VID_5986&PID_118A\0001
+Device Description:         USB Composite Device
+Class Name:                 USB
+Class GUID:                 {36fc9e60-c465-11cf-8056-444553540000}
+Manufacturer Name:          (Standard USB Host Controller)
+Status:                     Started
+Driver Name:                usb.inf
+
+Instance ID:                USB\VID_4C4A&PID_4155\433130373932312E
+Device Description:         USB Composite Device
+Class Name:                 USB
+Class GUID:                 {36fc9e60-c465-11cf-8056-444553540000}
+Manufacturer Name:          (Standard USB Host Controller)
+Status:                     Started
+Driver Name:                usb.inf
+
+Instance ID:                USB\VID_3554&PID_FC00\5&26b53364&0&9
+Device Description:         USB Composite Device
+Class Name:                 USB
+Class GUID:                 {36fc9e60-c465-11cf-8056-444553540000}
+Manufacturer Name:          (Standard USB Host Controller)
+Status:                     Started
+Driver Name:                usb.inf
+
+Instance ID:                USB\VID_0BDA&PID_5852\00e04c000001
+Device Description:         Realtek Bluetooth Adapter
+Class Name:                 Bluetooth
+Class GUID:                 {e0cbf06c-cd8b-4647-bb8a-263b43f0f974}
+Manufacturer Name:          Realtek Semiconductor Corp.
+Status:                     Started
+Driver Name:                oem167.inf
+

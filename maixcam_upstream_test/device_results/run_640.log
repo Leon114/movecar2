@@ -1,0 +1,111 @@
+IMPORT_CV2
+IMPORT_MAIX
+-- [I] [Maix Comm Protocol] listening on uart port: /dev/serial0
+IMPORT_DONE
+/tmp/run_upstream.py:35: DeprecationWarning: `np.int0` is a deprecated alias for `np.intp`.  (Deprecated NumPy 1.24)
+  compat_int0 = not hasattr(np, 'int0')
+OPEN_CAMERA 640 480
+[SAMPLE_COMM_SNS_ParseIni]-2191: Parse /mnt/data/sensor_cfg.ini
+[parse_source_devnum]-1784: devNum =  1
+[parse_sensor_name]-1865: sensor =  GCORE_GC4653_MIPI_4M_30FPS_10BIT
+[parse_sensor_busid]-1894: bus_id =  4
+[parse_sensor_i2caddr]-1905: sns_i2c_addr =  29
+[parse_sensor_mipidev]-1916: mipi_dev =  0
+[parse_sensor_laneid]-1927: Lane_id =  4, 3, 2, -1, -1
+[parse_sensor_pnswap]-1938: pn_swap =  0, 0, 0, 0, 0
+[parse_sensor_mclken]-1960: mclk_en =  1
+[parse_sensor_mclk]-1971: mclk =  1
+[SAMPLE_COMM_SNS_ParseIni]-2191: Parse /mnt/data/sensor_cfg.ini
+[parse_source_devnum]-1784: devNum =  1
+[parse_sensor_name]-1865: sensor =  GCORE_GC4653_MIPI_4M_30FPS_10BIT
+[parse_sensor_busid]-1894: bus_id =  4
+[parse_sensor_i2caddr]-1905: sns_i2c_addr =  29
+[parse_sensor_mipidev]-1916: mipi_dev =  0
+[parse_sensor_laneid]-1927: Lane_id =  4, 3, 2, -1, -1
+[parse_sensor_pnswap]-1938: pn_swap =  0, 0, 0, 0, 0
+[parse_sensor_mclken]-1960: mclk_en =  1
+[parse_sensor_mclk]-1971: mclk =  1
+try release sys ok
+[_mmf_init]-1144: maix multi-media version:67a90e2-musl_riscv64
+relese PoolId: 0, PhysAddr: 0x89500000, BlkSize: 5652480, BlkCnt: 3 Free: 2
+try release poolid:0 phy:0x89500000
+try release poolid:0 phy:0x89a64000
+try release poolid:0 phy:0x89fc8000
+maix multi-media init ok
+try release vio ok
+try release venc ok
+ISP Vipipe(0) Allocate pa(0x8a75f000) va(0x0x3fbb61a000) size(291424)
+stSnsrMode.u16Width 2560 stSnsrMode.u16Height 1440 25.000000 wdrMode 0 pstSnsObj 0x3fbc01a058
+[SAMPLE_COMM_VI_StartMIPI]-494: sensor 0 stDevAttr.devno 0
+awbInit ver 6.9@2021500
+0 R:1400 B:3100 CT:2850
+1 R:1500 B:2500 CT:3900
+2 R:2300 B:1600 CT:6500
+Golden 1024 1024 1024
+WB Quadratic:0
+isWdr:0
+ViPipe:0,===GC4653 1440P 30fps 10bit LINEAR Init OK!===
+********************************************************************************
+cvi_bin_isp message
+gerritId:      97347          commitId:      fc6ce647       
+md5:           d6db2297ddfd44e8252c1f3f888f47b2
+sensorNum      1              
+sensorName0    4653           
+
+PQBIN message
+gerritId:      
+              commitId:      fc6ce647       
+md5:           d6db2297ddfd44e8252c1f3f888f47b2
+sensorNum      1              
+sensorName0    4653           
+
+author:        lxowalle       desc:          gc4653 30fps   
+createTime:    2024-03-26 13:41:34version:                      
+tool Version:       v3.0.5.48           mode:      
+********************************************************************************
+[SAMPLE_COMM_ISP_Thread]-95: ISP Dev 0 running!
+0 R:1298 B:3773 CT:2688
+1 R:1629 B:2599 CT:3890
+2 R:2430 B:1675 CT:7300
+Golden 1629 1024 2599
+wdrLEOnly:1
+638
+81
+52
+35
+16
+STAGE_RESULT {"unit": 1, "target": 1, "frames": 5, "camera_reads": 5, "elapsed_s": 4.158055439999998, "loop_fps": 1.2024851693656116, "packets": [], "calls": [{"name": "color_blocks_position_WL", "color": "red", "returned_target": false, "ms": 849.767040000188}, {"name": "color_blocks_position_WL", "color": "red", "returned_target": false, "ms": 704.7573599998032}, {"name": "color_blocks_position_WL", "color": "red", "returned_target": false, "ms": 749.5158799999899}, {"name": "color_blocks_position_WL", "color": "red", "returned_target": false, "ms": 686.0825999999633}, {"name": "color_blocks_position_WL", "color": "red", "returned_target": false, "ms": 676.0186799999701}]}
+36
+24
+72
+101
+228
+STAGE_RESULT {"unit": 2, "target": 1, "frames": 5, "camera_reads": 5, "elapsed_s": 3.8974993199999517, "loop_fps": 1.282873860770824, "packets": [], "calls": [{"name": "color_blocks_position_WL", "color": "red", "returned_target": false, "ms": 768.5613199998897}, {"name": "color_blocks_position_WL", "color": "red", "returned_target": false, "ms": 761.6162399999666}, {"name": "color_blocks_position_WL", "color": "red", "returned_target": false, "ms": 723.4950800000206}, {"name": "color_blocks_position_WL", "color": "red", "returned_target": false, "ms": 697.6191199998993}, {"name": "color_blocks_position_WL", "color": "red", "returned_target": false, "ms": 690.8504400000766}]}
+STAGE_RESULT {"unit": 2, "target": 2, "frames": 5, "camera_reads": 5, "elapsed_s": 2.8899817600001825, "loop_fps": 1.7301147257066718, "packets": [], "calls": [{"name": "color_blocks_position_WL", "color": "green", "error": "ValueError: max() arg is an empty sequence", "ms": 517.612999999983}, {"name": "color_blocks_position_WL", "color": "green", "error": "ValueError: max() arg is an empty sequence", "ms": 543.1129999999484}, {"name": "color_blocks_position_WL", "color": "green", "error": "ValueError: max() arg is an empty sequence", "ms": 525.7022399998732}, {"name": "color_blocks_position_WL", "color": "green", "error": "ValueError: max() arg is an empty sequence", "ms": 529.0850799999589}, {"name": "color_blocks_position_WL", "color": "green", "error": "ValueError: max() arg is an empty sequence", "ms": 528.3154400001422}]}
+212
+211
+206
+221
+225
+STAGE_RESULT {"unit": 2, "target": 3, "frames": 5, "camera_reads": 5, "elapsed_s": 2.9331104399998367, "loop_fps": 1.704674986598963, "packets": [], "calls": [{"name": "color_blocks_position_WL", "color": "blue", "returned_target": false, "ms": 550.76224000004}, {"name": "color_blocks_position_WL", "color": "blue", "returned_target": false, "ms": 552.9100000001108}, {"name": "color_blocks_position_WL", "color": "blue", "returned_target": false, "ms": 550.4671599999256}, {"name": "color_blocks_position_WL", "color": "blue", "returned_target": false, "ms": 537.2296799998821}, {"name": "color_blocks_position_WL", "color": "blue", "returned_target": false, "ms": 547.5345999998353}]}
+STAGE_RESULT {"unit": 3, "target": 1, "frames": 5, "camera_reads": 5, "elapsed_s": 14.413473359999898, "loop_fps": 0.34689764743839896, "packets": [], "calls": [{"name": "color_circle_position", "color": null, "returned_target": false, "ms": 2908.2150000001548}, {"name": "color_circle_position", "color": null, "returned_target": false, "ms": 2858.4662000000662}, {"name": "color_circle_position", "color": null, "returned_target": false, "ms": 2812.710640000205}, {"name": "color_circle_position", "color": null, "returned_target": false, "ms": 2835.8987999999954}, {"name": "color_circle_position", "color": null, "returned_target": false, "ms": 2808.4074399998826}]}
+200
+184
+199
+199
+204
+STAGE_RESULT {"unit": 4, "target": 1, "frames": 5, "camera_reads": 5, "elapsed_s": 3.003731519999974, "loop_fps": 1.6645961753599214, "packets": [], "calls": [{"name": "color_blocks_position_WL", "color": "blue", "returned_target": false, "ms": 556.280519999973}, {"name": "color_blocks_position_WL", "color": "blue", "returned_target": false, "ms": 553.9514399999916}, {"name": "color_blocks_position_WL", "color": "blue", "returned_target": false, "ms": 592.7647199998773}, {"name": "color_blocks_position_WL", "color": "blue", "returned_target": false, "ms": 529.6563199999582}, {"name": "color_blocks_position_WL", "color": "blue", "returned_target": false, "ms": 533.260559999917}]}
+STAGE_RESULT {"unit": 5, "target": 1, "frames": 5, "camera_reads": 5, "elapsed_s": 14.327434240000002, "loop_fps": 0.3489808374789651, "packets": [], "calls": [{"name": "color_circle_position", "color": null, "returned_target": false, "ms": 2850.27955999999}, {"name": "color_circle_position", "color": null, "returned_target": false, "ms": 2834.484160000102}, {"name": "color_circle_position", "color": null, "returned_target": false, "ms": 2819.12208000017}, {"name": "color_circle_position", "color": null, "returned_target": false, "ms": 2769.1391200000908}, {"name": "color_circle_position", "color": null, "returned_target": false, "ms": 2837.6371599999857}]}
+167
+177
+172
+160
+142
+STAGE_RESULT {"unit": 8, "target": 1, "frames": 5, "camera_reads": 5, "elapsed_s": 3.008549319999929, "loop_fps": 1.6619305413281766, "packets": [], "calls": [{"name": "color_blocks_position_WL", "color": "blue", "returned_target": false, "ms": 547.5848400001269}, {"name": "color_blocks_position_WL", "color": "blue", "returned_target": false, "ms": 561.8650399999296}, {"name": "color_blocks_position_WL", "color": "blue", "returned_target": false, "ms": 559.8731600000519}, {"name": "color_blocks_position_WL", "color": "blue", "returned_target": false, "ms": 525.0011199998426}, {"name": "color_blocks_position_WL", "color": "blue", "returned_target": false, "ms": 572.0348400000148}]}
+未检测到二维码
+未检测到二维码
+未检测到二维码
+STAGE_RESULT {"unit": 9, "target": 1, "frames": 3, "camera_reads": 6, "elapsed_s": 7.801191600000038, "loop_fps": 0.3845566361938842, "packets": [], "calls": []}
+maix multi-media driver released.
+ISP Vipipe(0) Free pa(0x8a75f000) va(0x0x3fbb61a000)
+UPSTREAM_TEST_DONE 9

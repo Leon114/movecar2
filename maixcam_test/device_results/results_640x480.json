@@ -1,0 +1,109 @@
+{
+  "maixpy": "4.10.3",
+  "opencv": "4.9.0",
+  "tests": [
+    {
+      "resolution": [
+        640,
+        480
+      ],
+      "phase": "capture",
+      "frames": 60,
+      "elapsed_s": 2.014,
+      "pipeline_fps": 29.79,
+      "algorithm_ms_mean": 0.03,
+      "algorithm_ms_p95": 0.03,
+      "last_result": null
+    },
+    {
+      "resolution": [
+        640,
+        480
+      ],
+      "phase": "maix_lab_blobs",
+      "frames": 30,
+      "elapsed_s": 4.017,
+      "pipeline_fps": 7.47,
+      "algorithm_ms_mean": 123.0,
+      "algorithm_ms_p95": 136.77,
+      "last_result": 3
+    },
+    {
+      "resolution": [
+        640,
+        480
+      ],
+      "phase": "opencv_hsv_blobs",
+      "frames": 30,
+      "elapsed_s": 20.74,
+      "pipeline_fps": 1.45,
+      "algorithm_ms_mean": 680.93,
+      "algorithm_ms_p95": 693.49,
+      "last_result": [
+        [],
+        [],
+        [
+          [
+            133.76136779785156,
+            421.3011169433594
+          ],
+          [
+            618.4700317382812,
+            382.6768493652344
+          ],
+          [
+            631.5,
+            272.0
+          ],
+          [
+            8.0,
+            23.0
+          ],
+          [
+            587.5,
+            67.5
+          ]
+        ]
+      ]
+    },
+    {
+      "resolution": [
+        640,
+        480
+      ],
+      "phase": "opencv_hough_circles",
+      "frames": 10,
+      "elapsed_s": 3.705,
+      "pipeline_fps": 2.7,
+      "algorithm_ms_mean": 360.77,
+      "algorithm_ms_p95": 381.1,
+      "last_result": 0
+    },
+    {
+      "resolution": [
+        640,
+        480
+      ],
+      "phase": "opencv_qr",
+      "frames": 3,
+      "elapsed_s": 5.72,
+      "pipeline_fps": 0.52,
+      "algorithm_ms_mean": 1894.18,
+      "algorithm_ms_p95": 1910.18,
+      "last_result": ""
+    },
+    {
+      "resolution": [
+        640,
+        480
+      ],
+      "phase": "maix_qr",
+      "frames": 10,
+      "elapsed_s": 3.001,
+      "pipeline_fps": 3.33,
+      "algorithm_ms_mean": 289.2,
+      "algorithm_ms_p95": 295.88,
+      "last_result": 0
+    }
+  ]
+}

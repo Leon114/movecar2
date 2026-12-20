@@ -1,0 +1,20 @@
+{
+  "frames": 600,
+  "serial_packets": 600,
+  "total_wire_payload_bytes": 9000,
+  "all_packet_coordinates_match": true,
+  "receiver_errors": [],
+  "first_center": [
+    145,
+    117
+  ],
+  "first_packet_hex": "660202009100757700000000000000",
+  "last_center": [
+    145,
+    117
+  ],
+  "mean_extra_forward_and_echo_ms": 1.599601800014625,
+  "mean_serial_write_drain_ms": 1.023513200004042,
+  "physical_uart_tested": false,
+  "stm32_tested": false
+}
