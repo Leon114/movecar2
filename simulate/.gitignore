@@ -7,4 +7,7 @@ __pycache__/
 /.vscode/
 /outputs/*
 !/outputs/.gitkeep
+!/outputs/r11_mujoco_meta.json
+!/outputs/r11_strategy_search_2026.json
+!/outputs/r11_strategy_verify_2026.json
 MUJOCO_LOG.TXT

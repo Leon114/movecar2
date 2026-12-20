@@ -1,0 +1,146 @@
+{
+  "origin_sw_m": [
+    -0.021999999999999992,
+    -0.045835,
+    -0.126305
+  ],
+  "chassis_bounds_body_m": [
+    [
+      -0.149041,
+      -0.138552,
+      0.00111
+    ],
+    [
+      0.149484,
+      0.139593,
+      0.124158
+    ]
+  ],
+  "chassis_size_mm": [
+    298.53,
+    278.14,
+    123.05
+  ],
+  "yaw_axis_body_m": [
+    0.022,
+    -0.061305,
+    0.074835
+  ],
+  "cad_arm_angle_from_x_deg": 52.374,
+  "r_axis_body": [
+    0.610504,
+    0.792013,
+    0.0
+  ],
+  "yaw_range_deg": [
+    -280.0,
+    115.0
+  ],
+  "r_slide_range_m": [
+    -0.002,
+    0.142
+  ],
+  "z_slide_range_m": [
+    -0.0086,
+    0.1552
+  ],
+  "maix_cam_offset_right_mm": 3.5,
+  "maix_cam_offset_fwd_mm": 5.0,
+  "grip_center_cad_body_m": [
+    0.084119,
+    0.09889,
+    0.1677
+  ],
+  "grip_s_cad_m": 0.1648,
+  "grip_q_cad_m": 0.0486,
+  "grip_radius_cad_mm": 171.82,
+  "grip_z_cad_mm": 167.7,
+  "claw_z_bottom_cad_mm": 163.2,
+  "tray_cup_floor_z_m": 0.0878,
+  "trays": [
+    {
+      "slot": 1,
+      "pos_body_m": [
+        -0.063923,
+        0.087169,
+        0.095335
+      ],
+      "yaw_from_x_deg": 120.058,
+      "yaw_from_cad_deg": 67.684,
+      "radius_from_yaw_mm": 171.54,
+      "inner_r_mm": 26.5
+    },
+    {
+      "slot": 2,
+      "pos_body_m": [
+        0.027828,
+        0.110593,
+        0.095335
+      ],
+      "yaw_from_x_deg": 88.058,
+      "yaw_from_cad_deg": 35.684,
+      "radius_from_yaw_mm": 172.0,
+      "inner_r_mm": 26.5
+    },
+    {
+      "slot": 3,
+      "pos_body_m": [
+        0.117696,
+        0.080881,
+        0.095335
+      ],
+      "yaw_from_x_deg": 56.058,
+      "yaw_from_cad_deg": 3.684,
+      "radius_from_yaw_mm": 171.39,
+      "inner_r_mm": 26.5
+    }
+  ],
+  "qr_cam_pos_body_m": [
+    0.005125,
+    -0.133786,
+    0.108635
+  ],
+  "qr_cam_dir_body": [
+    0.0,
+    -1.0,
+    0.0
+  ],
+  "qr_cam_spec": {
+    "model": "HQ-USB-1080HD-1",
+    "sensor": "OV2775 (1920x1080, 2.8um)",
+    "efl_mm": 2.3,
+    "f_no": 2.0,
+    "sensor_16_9_mm": [
+      5.376,
+      3.024
+    ],
+    "sensor_4_3_mm": [
+      4.032,
+      3.024
+    ],
+    "resolution_config": [
+      640,
+      480
+    ],
+    "resolution_default": [
+      1280,
+      720
+    ],
+    "vfov_pinhole_deg": 66.64,
+    "hfov_4_3_pinhole_deg": 82.52,
+    "hfov_16_9_pinhole_deg": 98.89,
+    "dfov_spec_deg": "130+-15",
+    "tv_distortion_pct": "<12.2%",
+    "object_distance_cm": "70-inf",
+    "module_size_mm": [
+      35.0,
+      15.0,
+      13.1
+    ]
+  },
+  "maix_cam_pos_body_m": [
+    0.078136,
+    0.091128,
+    0.291885
+  ]
+}

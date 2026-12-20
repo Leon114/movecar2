@@ -1,0 +1,74 @@
+[
+  {
+    "label": "V1_both_ccw_b2.8_s1",
+    "ok": true,
+    "t": 184.1,
+    "score": 120.0,
+    "maxOff": 0.67,
+    "stk": 3,
+    "Rmax": 117.14,
+    "lim": true,
+    "in2400": true,
+    "wall": 7.5
+  },
+  {
+    "label": "V2_both_ccw_b5.2_s1",
+    "ok": true,
+    "t": 184.11,
+    "score": 120.0,
+    "maxOff": 0.89,
+    "stk": 3,
+    "Rmax": 117.29,
+    "lim": true,
+    "in2400": true,
+    "wall": 7.8
+  },
+  {
+    "label": "V3_both_ccw_b6.5_s1",
+    "ok": true,
+    "t": 184.14,
+    "score": 120.0,
+    "maxOff": 1.01,
+    "stk": 3,
+    "Rmax": 117.19,
+    "lim": true,
+    "in2400": true,
+    "wall": 7.3
+  },
+  {
+    "label": "V4_both_ccw_b5.2_dual_s1_s3",
+    "ok": true,
+    "t": 177.53,
+    "score": 120.0,
+    "maxOff": 0.98,
+    "stk": 3,
+    "Rmax": 119.7,
+    "lim": true,
+    "in2400": true,
+    "wall": 7.5
+  },
+  {
+    "label": "V5_both_ccw_b6.5_dual_s1_s3",
+    "ok": true,
+    "t": 177.55,
+    "score": 120.0,
+    "maxOff": 1.27,
+    "stk": 3,
+    "Rmax": 119.72,
+    "lim": true,
+    "in2400": true,
+    "wall": 7.8
+  },
+  {
+    "label": "V6_both_ccw_b5.2_dual_s1_s3_cw",
+    "ok": true,
+    "t": 157.5,
+    "score": 120.0,
+    "maxOff": 0.66,
+    "stk": 3,
+    "Rmax": 131.85,
+    "lim": true,
+    "in2400": true,
+    "wall": 6.1
+  }
+]
